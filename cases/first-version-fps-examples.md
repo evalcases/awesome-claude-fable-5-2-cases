@@ -1,6 +1,6 @@
 # First-Version Game Examples, Including FPS
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/first-version-fps-examples
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/first-version-fps-examples
 
 A set of first-attempt browser games, including first-person shooters, kept as generated.
 
@@ -15,11 +15,11 @@ A set of first-attempt browser games, including first-person shooters, kept as g
 
 [![First-Version Game Examples, Including FPS](https://files.evalcases.com/cases/first-version-fps-examples/cover-098bc0451796.jpg)](https://www.evalcases.com/cases/first-version-fps-examples)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/first-version-fps-examples)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/first-version-fps-examples)
 
 **Note:** Via @felixrieseberg on X.
 
 ---
-[Original post](https://x.com/felixrieseberg/status/2119867839033352596) by @felixrieseberg · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/first-version-fps-examples)
+[Original post](https://x.com/felixrieseberg/status/2119867839033352596) by @felixrieseberg · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/first-version-fps-examples)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

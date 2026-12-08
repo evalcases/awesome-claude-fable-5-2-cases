@@ -1,6 +1,6 @@
 # Chrome Dinosaur Becomes Rambo
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/chrome-dino-rambo
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/chrome-dino-rambo
 
 Chrome's offline dinosaur reimagined as an armed Rambo-style 3D action game.
 
@@ -15,11 +15,11 @@ Chrome's offline dinosaur reimagined as an armed Rambo-style 3D action game.
 
 [![Chrome Dinosaur Becomes Rambo](https://files.evalcases.com/cases/chrome-dino-rambo/cover-d4f4f2e56cac.jpg)](https://www.evalcases.com/cases/chrome-dino-rambo)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/chrome-dino-rambo)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/chrome-dino-rambo)
 
 **Note:** Via @noclipepe on X.
 
 ---
-[Original post](https://x.com/noclipepe/status/2119927838321328577) by @noclipepe · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/chrome-dino-rambo)
+[Original post](https://x.com/noclipepe/status/2119927838321328577) by @noclipepe · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/chrome-dino-rambo)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

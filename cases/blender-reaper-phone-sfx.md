@@ -1,6 +1,6 @@
 # Blender x Reaper: Phone-Recorded Sound Effects
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/blender-reaper-phone-sfx
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/blender-reaper-phone-sfx
 
 Phone recordings processed in Reaper into sound effects for a Blender 3D sequence.
 
@@ -16,11 +16,11 @@ Phone recordings processed in Reaper into sound effects for a Blender 3D sequenc
 
 [![Blender x Reaper: Phone-Recorded Sound Effects](https://files.evalcases.com/cases/blender-reaper-phone-sfx/cover-60a9c01c1891.jpg)](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
 
 **Note:** Via @AmirMushich on X.
 
 ---
-[Original post](https://x.com/AmirMushich/status/2119903338078564844) by @AmirMushich · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
+[Original post](https://x.com/AmirMushich/status/2119903338078564844) by @AmirMushich · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

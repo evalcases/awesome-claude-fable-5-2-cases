@@ -1,6 +1,6 @@
 # Coming for Your Jobs: A Video Editor Manifesto
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/coming-for-video-editor-jobs
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/coming-for-video-editor-jobs
 
 A coded declaration video, aimed at video editors, about AI coming for their jobs.
 
@@ -15,11 +15,11 @@ A coded declaration video, aimed at video editors, about AI coming for their job
 
 [![Coming for Your Jobs: A Video Editor Manifesto](../assets/coming-for-video-editor-jobs.jpg)](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
 
 **Note:** Via @ChrisGPT on X.
 
 ---
-[Original post](https://x.com/ChrisGPT/status/2119998815856218494) by @ChrisGPT · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
+[Original post](https://x.com/ChrisGPT/status/2119998815856218494) by @ChrisGPT · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Mirror Earth: The Real Earth as a Destructible Map
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/mirror-earth-destructible-map
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/mirror-earth-destructible-map
 
 Mirror Earth, a browser game that turns real-world geography into a destructible game map.
 
@@ -15,11 +15,11 @@ Mirror Earth, a browser game that turns real-world geography into a destructible
 
 [![Mirror Earth: The Real Earth as a Destructible Map](../assets/mirror-earth-destructible-map.jpg)](https://www.evalcases.com/cases/mirror-earth-destructible-map)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/mirror-earth-destructible-map)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/mirror-earth-destructible-map)
 
 **Note:** Via @mattshumer_ on X.
 
 ---
-[Original post](https://x.com/mattshumer_/status/2119877065701036047) by @mattshumer_ · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/mirror-earth-destructible-map)
+[Original post](https://x.com/mattshumer_/status/2119877065701036047) by @mattshumer_ · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/mirror-earth-destructible-map)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

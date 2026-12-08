@@ -1,6 +1,6 @@
 # One-Shot Generation Collection
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/one-shot-generation-collection
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/one-shot-generation-collection
 
 A collection of one-shot generations from Fable 5.2.
 
@@ -16,11 +16,11 @@ A collection of one-shot generations from Fable 5.2.
 
 [![One-Shot Generation Collection](https://files.evalcases.com/cases/one-shot-generation-collection/cover-f807dc499d72.jpg)](https://www.evalcases.com/cases/one-shot-generation-collection)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/one-shot-generation-collection)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-shot-generation-collection)
 
 **Note:** Via @WesRoth on X.
 
 ---
-[Original post](https://x.com/WesRoth/status/2119953913160093817) by @WesRoth · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/one-shot-generation-collection)
+[Original post](https://x.com/WesRoth/status/2119953913160093817) by @WesRoth · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/one-shot-generation-collection)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

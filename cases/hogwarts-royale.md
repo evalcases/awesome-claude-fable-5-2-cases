@@ -1,6 +1,6 @@
 # Hogwarts Royale
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/hogwarts-royale
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/hogwarts-royale
 
 Hogwarts Royale, a battle royale game set in a Hogwarts-style castle.
 
@@ -15,11 +15,11 @@ Hogwarts Royale, a battle royale game set in a Hogwarts-style castle.
 
 [![Hogwarts Royale](https://files.evalcases.com/cases/hogwarts-royale/cover-08b7b9e14e3b.jpg)](https://www.evalcases.com/cases/hogwarts-royale)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/hogwarts-royale)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/hogwarts-royale)
 
 **Note:** Via @mattshumer_ on X.
 
 ---
-[Original post](https://x.com/mattshumer_/status/2119872098306810226) by @mattshumer_ · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/hogwarts-royale)
+[Original post](https://x.com/mattshumer_/status/2119872098306810226) by @mattshumer_ · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/hogwarts-royale)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

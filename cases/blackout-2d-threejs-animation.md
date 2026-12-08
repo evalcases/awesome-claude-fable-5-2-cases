@@ -1,6 +1,6 @@
 # Blackout: 79-Second 2D Animation in Three.js
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/blackout-2d-threejs-animation
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/blackout-2d-threejs-animation
 
 Blackout, a 79-second 2D animation rendered with Three.js.
 
@@ -16,11 +16,11 @@ Blackout, a 79-second 2D animation rendered with Three.js.
 
 [![Blackout: 79-Second 2D Animation in Three.js](https://files.evalcases.com/cases/blackout-2d-threejs-animation/cover-f43f50cda34f.jpg)](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
 
 **Note:** Via @anstapnever on X.
 
 ---
-[Original post](https://x.com/anstapnever/status/2119915123070644263) by @anstapnever · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
+[Original post](https://x.com/anstapnever/status/2119915123070644263) by @anstapnever · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

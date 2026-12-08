@@ -1,6 +1,6 @@
 # Ribbon Hero Opening Screen
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ribbon-hero-opening-screen
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ribbon-hero-opening-screen
 
 An animated opening screen for Ribbon Hero.
 
@@ -15,11 +15,11 @@ An animated opening screen for Ribbon Hero.
 
 [![Ribbon Hero Opening Screen](../assets/ribbon-hero-opening-screen.jpg)](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
 
 **Note:** Via @viktoroddy on X.
 
 ---
-[Original post](https://x.com/viktoroddy/status/2119985044542705916) by @viktoroddy · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
+[Original post](https://x.com/viktoroddy/status/2119985044542705916) by @viktoroddy · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

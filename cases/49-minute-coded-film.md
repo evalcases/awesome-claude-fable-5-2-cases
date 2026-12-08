@@ -1,6 +1,6 @@
 # A 49-Minute Coded Film
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/49-minute-coded-film
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/49-minute-coded-film
 
 A coded film running roughly 49 minutes, generated end to end with the model.
 
@@ -15,11 +15,11 @@ A coded film running roughly 49 minutes, generated end to end with the model.
 
 [![A 49-Minute Coded Film](https://files.evalcases.com/cases/49-minute-coded-film/cover-161b9f83491a.jpg)](https://www.evalcases.com/cases/49-minute-coded-film)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/49-minute-coded-film)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/49-minute-coded-film)
 
 **Note:** Via @mattshumer_ on X.
 
 ---
-[Original post](https://x.com/mattshumer_/status/2119900920347828670) by @mattshumer_ · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/49-minute-coded-film)
+[Original post](https://x.com/mattshumer_/status/2119900920347828670) by @mattshumer_ · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/49-minute-coded-film)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

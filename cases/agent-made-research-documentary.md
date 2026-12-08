@@ -1,6 +1,6 @@
 # Agent-Made Research Documentary
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/agent-made-research-documentary
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/agent-made-research-documentary
 
 An agent interviews researchers and then edits the recordings into a documentary.
 
@@ -15,11 +15,11 @@ An agent interviews researchers and then edits the recordings into a documentary
 
 [![Agent-Made Research Documentary](https://files.evalcases.com/cases/agent-made-research-documentary/cover-d5932e93f6a7.jpg)](https://www.evalcases.com/cases/agent-made-research-documentary)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/agent-made-research-documentary)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/agent-made-research-documentary)
 
 **Note:** Via @danshipper on X.
 
 ---
-[Original post](https://x.com/danshipper/status/2119869228207546638) by @danshipper · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/agent-made-research-documentary)
+[Original post](https://x.com/danshipper/status/2119869228207546638) by @danshipper · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/agent-made-research-documentary)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

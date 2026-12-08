@@ -1,6 +1,6 @@
 # Jelly Orca Material Study
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/jelly-orca-material-study
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/jelly-orca-material-study
 
 A 3D material study of a translucent jelly orca.
 
@@ -15,11 +15,11 @@ A 3D material study of a translucent jelly orca.
 
 [![Jelly Orca Material Study](https://files.evalcases.com/cases/jelly-orca-material-study/cover-2eb65223710f.jpg)](https://www.evalcases.com/cases/jelly-orca-material-study)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/jelly-orca-material-study)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/jelly-orca-material-study)
 
 **Note:** Via @vib3coded on X.
 
 ---
-[Original post](https://x.com/vib3coded/status/2119951060752375827) by @vib3coded · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/jelly-orca-material-study)
+[Original post](https://x.com/vib3coded/status/2119951060752375827) by @vib3coded · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/jelly-orca-material-study)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

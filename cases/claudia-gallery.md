@@ -1,6 +1,6 @@
 # Claudia Gallery
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/claudia-gallery
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/claudia-gallery
 
 Claudia Gallery, a coded animated gallery piece.
 
@@ -15,11 +15,11 @@ Claudia Gallery, a coded animated gallery piece.
 
 [![Claudia Gallery](../assets/claudia-gallery.jpg)](https://www.evalcases.com/cases/claudia-gallery)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/claudia-gallery)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/claudia-gallery)
 
 **Note:** Via @anabology on X.
 
 ---
-[Original post](https://x.com/anabology/status/2120010995309457643) by @anabology · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/claudia-gallery)
+[Original post](https://x.com/anabology/status/2120010995309457643) by @anabology · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/claudia-gallery)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

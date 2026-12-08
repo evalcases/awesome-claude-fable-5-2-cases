@@ -1,6 +1,6 @@
 # Gears of War-Style Shooter in Unreal Engine
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter
 
 A third-person cover shooter prototype in Unreal Engine in the style of Gears of War.
 
@@ -16,11 +16,11 @@ A third-person cover shooter prototype in Unreal Engine in the style of Gears of
 
 [![Gears of War-Style Shooter in Unreal Engine](https://files.evalcases.com/cases/gears-of-war-style-unreal-shooter/cover-b2483116ad4a.jpg)](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
 
 **Note:** Via @MatthewBerman on X.
 
 ---
-[Original post](https://x.com/MatthewBerman/status/2119868629491789992) by @MatthewBerman · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
+[Original post](https://x.com/MatthewBerman/status/2119868629491789992) by @MatthewBerman · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

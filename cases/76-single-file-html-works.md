@@ -1,6 +1,6 @@
 # Portfolio of 76 Single-File HTML Works
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/76-single-file-html-works
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/76-single-file-html-works
 
 A portfolio of 76 visual works, each a single self-contained HTML file.
 
@@ -15,11 +15,11 @@ A portfolio of 76 visual works, each a single self-contained HTML file.
 
 [![Portfolio of 76 Single-File HTML Works](../assets/76-single-file-html-works.jpg)](https://www.evalcases.com/cases/76-single-file-html-works)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/76-single-file-html-works)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/76-single-file-html-works)
 
 **Note:** Via @MiaAI_lab on X.
 
 ---
-[Original post](https://x.com/MiaAI_lab/status/2119930229661503893) by @MiaAI_lab · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/76-single-file-html-works)
+[Original post](https://x.com/MiaAI_lab/status/2119930229661503893) by @MiaAI_lab · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/76-single-file-html-works)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

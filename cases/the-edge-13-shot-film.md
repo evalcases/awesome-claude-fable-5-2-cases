@@ -1,6 +1,6 @@
 # The Edge: A 13-Shot Short Film
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/the-edge-13-shot-film
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/the-edge-13-shot-film
 
 The Edge, a 13-shot short film made by combining Blender with web rendering.
 
@@ -16,11 +16,11 @@ The Edge, a 13-shot short film made by combining Blender with web rendering.
 
 [![The Edge: A 13-Shot Short Film](https://files.evalcases.com/cases/the-edge-13-shot-film/cover-f7aa73469a08.jpg)](https://www.evalcases.com/cases/the-edge-13-shot-film)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/the-edge-13-shot-film)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/the-edge-13-shot-film)
 
 **Note:** Via @rileybrown on X.
 
 ---
-[Original post](https://x.com/rileybrown/status/2119902109709537708) by @rileybrown · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/the-edge-13-shot-film)
+[Original post](https://x.com/rileybrown/status/2119902109709537708) by @rileybrown · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/the-edge-13-shot-film)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

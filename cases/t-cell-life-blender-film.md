@@ -1,6 +1,6 @@
 # T-Cell Life Film in Blender
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/t-cell-life-blender-film
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/t-cell-life-blender-film
 
 A 12,480-frame Blender film about the life of a T-cell, with narration and score added.
 
@@ -16,11 +16,11 @@ A 12,480-frame Blender film about the life of a T-cell, with narration and score
 
 [![T-Cell Life Film in Blender](../assets/t-cell-life-blender-film.jpg)](https://www.evalcases.com/cases/t-cell-life-blender-film)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/t-cell-life-blender-film)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/t-cell-life-blender-film)
 
 **Note:** Via @DeryaTR_ on X.
 
 ---
-[Original post](https://x.com/DeryaTR_/status/2120382619082727604) by @DeryaTR_ · added to EvalCases on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/t-cell-life-blender-film)
+[Original post](https://x.com/DeryaTR_/status/2120382619082727604) by @DeryaTR_ · added to VibeBench on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/t-cell-life-blender-film)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

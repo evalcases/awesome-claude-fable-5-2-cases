@@ -1,6 +1,6 @@
 # Childhood Carpet Racing
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/childhood-carpet-racing
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/childhood-carpet-racing
 
 A 3D racing game played on a childhood play-mat carpet.
 
@@ -15,11 +15,11 @@ A 3D racing game played on a childhood play-mat carpet.
 
 [![Childhood Carpet Racing](https://files.evalcases.com/cases/childhood-carpet-racing/cover-18878818b057.jpg)](https://www.evalcases.com/cases/childhood-carpet-racing)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/childhood-carpet-racing)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/childhood-carpet-racing)
 
 **Note:** Via @noclipepe on X.
 
 ---
-[Original post](https://x.com/noclipepe/status/2119728047754547326) by @noclipepe · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/childhood-carpet-racing)
+[Original post](https://x.com/noclipepe/status/2119728047754547326) by @noclipepe · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/childhood-carpet-racing)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

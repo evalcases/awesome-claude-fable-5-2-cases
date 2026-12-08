@@ -1,6 +1,6 @@
 # Browser FPS with Armory and Desert Town
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/browser-fps-desert-town
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/browser-fps-desert-town
 
 A browser first-person shooter with an armory screen and a desert town map.
 
@@ -15,11 +15,11 @@ A browser first-person shooter with an armory screen and a desert town map.
 
 [![Browser FPS with Armory and Desert Town](https://files.evalcases.com/cases/browser-fps-desert-town/cover-664efd2d48ca.jpg)](https://www.evalcases.com/cases/browser-fps-desert-town)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/browser-fps-desert-town)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/browser-fps-desert-town)
 
 **Note:** Via @alightinastorm on X.
 
 ---
-[Original post](https://x.com/alightinastorm/status/2120020469487440210) by @alightinastorm · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/browser-fps-desert-town)
+[Original post](https://x.com/alightinastorm/status/2120020469487440210) by @alightinastorm · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/browser-fps-desert-town)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

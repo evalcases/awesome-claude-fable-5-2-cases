@@ -1,6 +1,6 @@
 # Python-Simulated Brushstroke Paintings
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/python-simulated-brushstroke-painting
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/python-simulated-brushstroke-painting
 
 Paintings in a fictional artist's style, produced by simulating brushstrokes in Python.
 
@@ -16,11 +16,11 @@ Paintings in a fictional artist's style, produced by simulating brushstrokes in 
 
 [![Python-Simulated Brushstroke Paintings](https://files.evalcases.com/cases/python-simulated-brushstroke-painting/cover-f78bbe94daf0.jpg)](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
 
 **Note:** Via @jkeatn on X.
 
 ---
-[Original post](https://x.com/jkeatn/status/2119874007382299087) by @jkeatn · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
+[Original post](https://x.com/jkeatn/status/2119874007382299087) by @jkeatn · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

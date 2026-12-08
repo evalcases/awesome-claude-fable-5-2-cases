@@ -1,6 +1,6 @@
 # Metallic Logo 3D Motion Graphics
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/metallic-logo-3d-motion
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/metallic-logo-3d-motion
 
 A metallic logo turned into a 3D motion graphics sequence.
 
@@ -15,11 +15,11 @@ A metallic logo turned into a 3D motion graphics sequence.
 
 [![Metallic Logo 3D Motion Graphics](https://files.evalcases.com/cases/metallic-logo-3d-motion/cover-7bf2e518bd92.jpg)](https://www.evalcases.com/cases/metallic-logo-3d-motion)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/metallic-logo-3d-motion)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/metallic-logo-3d-motion)
 
 **Note:** Via @hello_amani on X.
 
 ---
-[Original post](https://x.com/hello_amani/status/2119873980786237842) by @hello_amani · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/metallic-logo-3d-motion)
+[Original post](https://x.com/hello_amani/status/2119873980786237842) by @hello_amani · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/metallic-logo-3d-motion)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

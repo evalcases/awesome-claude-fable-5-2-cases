@@ -1,6 +1,6 @@
 # Prebid Brief: Pre-Tender Opportunity Finder
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/prebid-brief-tender-finder
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/prebid-brief-tender-finder
 
 Prebid Brief, a tool that finds pre-tender business opportunities in government meeting agendas.
 
@@ -15,11 +15,11 @@ Prebid Brief, a tool that finds pre-tender business opportunities in government 
 
 [![Prebid Brief: Pre-Tender Opportunity Finder](../assets/prebid-brief-tender-finder.jpg)](https://www.evalcases.com/cases/prebid-brief-tender-finder)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/prebid-brief-tender-finder)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/prebid-brief-tender-finder)
 
 **Note:** Via @emollick on X.
 
 ---
-[Original post](https://x.com/emollick/status/2119870150845599972) by @emollick · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/prebid-brief-tender-finder)
+[Original post](https://x.com/emollick/status/2119870150845599972) by @emollick · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/prebid-brief-tender-finder)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

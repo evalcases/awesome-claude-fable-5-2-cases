@@ -1,6 +1,6 @@
 # Arena FPS with Portals in an Office
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/office-portal-arena-fps
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/office-portal-arena-fps
 
 An arena first-person shooter with portals, set in an office.
 
@@ -15,11 +15,11 @@ An arena first-person shooter with portals, set in an office.
 
 [![Arena FPS with Portals in an Office](https://files.evalcases.com/cases/office-portal-arena-fps/cover-54f86eae393e.jpg)](https://www.evalcases.com/cases/office-portal-arena-fps)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/office-portal-arena-fps)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/office-portal-arena-fps)
 
 **Note:** Via @_sholtodouglas on X.
 
 ---
-[Original post](https://x.com/_sholtodouglas/status/2119935331499925557) by @_sholtodouglas · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/office-portal-arena-fps)
+[Original post](https://x.com/_sholtodouglas/status/2119935331499925557) by @_sholtodouglas · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/office-portal-arena-fps)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

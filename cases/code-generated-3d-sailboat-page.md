@@ -1,6 +1,6 @@
 # Code-Generated 3D Sailboat Web Page
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/code-generated-3d-sailboat-page
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/code-generated-3d-sailboat-page
 
 A web page presenting a 3D sailboat modeled entirely in code.
 
@@ -15,11 +15,11 @@ A web page presenting a 3D sailboat modeled entirely in code.
 
 [![Code-Generated 3D Sailboat Web Page](https://files.evalcases.com/cases/code-generated-3d-sailboat-page/cover-3dbc62cf37ca.jpg)](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
 
 **Note:** Via @marcthecreatorr on X.
 
 ---
-[Original post](https://x.com/marcthecreatorr/status/2119890973560054072) by @marcthecreatorr · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
+[Original post](https://x.com/marcthecreatorr/status/2119890973560054072) by @marcthecreatorr · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._
