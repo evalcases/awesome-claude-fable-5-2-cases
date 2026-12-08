@@ -13,9 +13,9 @@
 
 ## Output
 
-[![Claude Fable 5.2 用代码逐帧画出的蜡笔小鸟动画 — play on EvalCases](https://files.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation/x-image-8832ab5c4a66.jpg)](https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation)
+[![Claude Fable 5.2 用代码逐帧画出的蜡笔小鸟动画 — watch on EvalCases](https://files.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation/x-image-8832ab5c4a66.jpg)](https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation) · [Video file](https://files.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation/x-video-8dbaa62a63f2.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation)
 
 ---
 [Original post](https://x.com/kevin_t_ngo/status/2128653127729762324) by @kevin_t_ngo · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation)

@@ -13,9 +13,9 @@ The author used Claude Fable 5.2 to make a short about human evolution from clay
 
 ## Output
 
-[![Claude Fable 5.2 Short on Human Evolution from Clay to Intelligence — play on EvalCases](https://files.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution/x-image-d5037d92fbf7.jpg)](https://www.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution)
+[![Claude Fable 5.2 Short on Human Evolution from Clay to Intelligence — watch on EvalCases](https://files.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution/x-image-d5037d92fbf7.jpg)](https://www.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution) · [Video file](https://files.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution/x-video-e1f0df102142.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution)
 
 ---
 [Original post](https://x.com/withbassam/status/2128792460310528035) by @withbassam · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution)
