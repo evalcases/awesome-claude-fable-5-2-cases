@@ -13,7 +13,7 @@ A portfolio of 76 visual works, each a single self-contained HTML file.
 
 ## Output
 
-[![Portfolio of 76 Single-File HTML Works](https://www.evalcases.com/og.png?title=Portfolio+of+76+Single-File+HTML+Works&subtitle=A+portfolio+of+76+visual+works%2C+each+a+single+self-contained+HTML+file.)](https://www.evalcases.com/cases/76-single-file-html-works)
+[![Portfolio of 76 Single-File HTML Works](../assets/76-single-file-html-works.jpg)](https://www.evalcases.com/cases/76-single-file-html-works)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/76-single-file-html-works)
 

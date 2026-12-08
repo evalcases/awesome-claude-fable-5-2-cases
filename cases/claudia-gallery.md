@@ -13,7 +13,7 @@ Claudia Gallery, a coded animated gallery piece.
 
 ## Output
 
-[![Claudia Gallery](https://files.evalcases.com/cases/claudia-gallery/cover-97bfd0626505.jpg)](https://www.evalcases.com/cases/claudia-gallery)
+[![Claudia Gallery](../assets/claudia-gallery.jpg)](https://www.evalcases.com/cases/claudia-gallery)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/claudia-gallery)
 

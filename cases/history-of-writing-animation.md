@@ -13,7 +13,7 @@ A 96-second coded animation that walks through the history of writing.
 
 ## Output
 
-[![The History of Writing Animation](https://files.evalcases.com/cases/history-of-writing-animation/cover-f46ded2a4193.jpg)](https://www.evalcases.com/cases/history-of-writing-animation)
+[![The History of Writing Animation](../assets/history-of-writing-animation.jpg)](https://www.evalcases.com/cases/history-of-writing-animation)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/history-of-writing-animation)
 

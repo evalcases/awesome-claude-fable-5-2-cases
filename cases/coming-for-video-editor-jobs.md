@@ -13,7 +13,7 @@ A coded declaration video, aimed at video editors, about AI coming for their job
 
 ## Output
 
-[![Coming for Your Jobs: A Video Editor Manifesto](https://files.evalcases.com/cases/coming-for-video-editor-jobs/cover-9d248c0a09b7.jpg)](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
+[![Coming for Your Jobs: A Video Editor Manifesto](../assets/coming-for-video-editor-jobs.jpg)](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/coming-for-video-editor-jobs)
 

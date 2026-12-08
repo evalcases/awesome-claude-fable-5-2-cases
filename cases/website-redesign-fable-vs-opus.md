@@ -13,7 +13,7 @@ Fable and Opus given the same website redesign brief, with both results compared
 
 ## Output
 
-[![Website Redesign Brief: Fable vs Opus](https://www.evalcases.com/og.png?title=Website+Redesign+Brief%3A+Fable+vs+Opus&subtitle=Fable+and+Opus+given+the+same+website+redesign+brief%2C+with+both+results+compared.)](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
+[![Website Redesign Brief: Fable vs Opus](../assets/website-redesign-fable-vs-opus.jpg)](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
 

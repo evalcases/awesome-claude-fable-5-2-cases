@@ -14,7 +14,7 @@ A 12,480-frame Blender film about the life of a T-cell, with narration and score
 
 ## Output
 
-[![T-Cell Life Film in Blender](https://files.evalcases.com/cases/t-cell-life-blender-film/cover-b1b5382764b0.jpg)](https://www.evalcases.com/cases/t-cell-life-blender-film)
+[![T-Cell Life Film in Blender](../assets/t-cell-life-blender-film.jpg)](https://www.evalcases.com/cases/t-cell-life-blender-film)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/t-cell-life-blender-film)
 

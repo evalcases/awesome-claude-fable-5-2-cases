@@ -13,7 +13,7 @@ A collection page for three games: Saltline, Clockmaker's Heart and Tidewright.
 
 ## Output
 
-[![Three Games: Saltline, Clockmaker's Heart, Tidewright](https://www.evalcases.com/og.png?title=Three+Games%3A+Saltline%2C+Clockmaker%27s+Heart%2C+Tidewright&subtitle=A+collection+page+for+three+games%3A+Saltline%2C+Clockmaker%27s+Heart+and+Tidewright.)](https://www.evalcases.com/cases/three-games-collection)
+[![Three Games: Saltline, Clockmaker's Heart, Tidewright](../assets/three-games-collection.jpg)](https://www.evalcases.com/cases/three-games-collection)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/three-games-collection)
 

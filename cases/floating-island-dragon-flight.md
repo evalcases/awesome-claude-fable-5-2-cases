@@ -13,7 +13,7 @@ A dragon leaps off a floating island to test camera angles and flight feel.
 
 ## Output
 
-[![Dragon Flight off a Floating Island](https://files.evalcases.com/cases/floating-island-dragon-flight/cover-1817ac72c3be.jpg)](https://www.evalcases.com/cases/floating-island-dragon-flight)
+[![Dragon Flight off a Floating Island](../assets/floating-island-dragon-flight.jpg)](https://www.evalcases.com/cases/floating-island-dragon-flight)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/floating-island-dragon-flight)
 

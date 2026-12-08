@@ -13,7 +13,7 @@ Prebid Brief, a tool that finds pre-tender business opportunities in government 
 
 ## Output
 
-[![Prebid Brief: Pre-Tender Opportunity Finder](https://www.evalcases.com/og.png?title=Prebid+Brief%3A+Pre-Tender+Opportunity+Finder&subtitle=Prebid+Brief%2C+a+tool+that+finds+pre-tender+business+opportunities+in+government+meeting+agendas.)](https://www.evalcases.com/cases/prebid-brief-tender-finder)
+[![Prebid Brief: Pre-Tender Opportunity Finder](../assets/prebid-brief-tender-finder.jpg)](https://www.evalcases.com/cases/prebid-brief-tender-finder)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/prebid-brief-tender-finder)
 
