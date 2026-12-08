@@ -8,7 +8,7 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench
 **Released:** 2026-11-09  
 **On VibeBench:** https://www.evalcases.com/models/claude-fable-5-2
 
-## Cases (64)
+## Cases (65)
 
 <table>
 <tr>
@@ -33,31 +33,31 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/portals-471-coded-worlds"><img src="assets/thumbs/portals-471-coded-worlds.jpg" width="200" alt="Portals: Flying Through 471 Coded Worlds"></a><br><a href="cases/portals-471-coded-worlds.md">Portals: Flying Through 471 Coded Worlds</a> · 👍 2k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/flight-through-a-living-world"><img src="assets/thumbs/flight-through-a-living-world.jpg" width="200" alt="Flight Through a Living World"></a><br><a href="cases/flight-through-a-living-world.md">Flight Through a Living World</a> · 👍 1.6k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/t-cell-life-blender-film"><img src="assets/thumbs/t-cell-life-blender-film.jpg" width="200" alt="T-Cell Life Film in Blender"></a><br><a href="cases/t-cell-life-blender-film.md">T-Cell Life Film in Blender</a> · 👍 1.4k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/indiranagar-square-kilometer"><img src="assets/thumbs/indiranagar-square-kilometer.jpg" width="200" alt="One Square Kilometer of Indiranagar"></a><br><a href="cases/indiranagar-square-kilometer.md">One Square Kilometer of Indiranagar</a> · 👍 1.2k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation"><img src="assets/thumbs/claude-fable-5-2-crayon-bird-animation.jpg" width="200" alt="Claude Fable 5.2 用代码逐帧画出的蜡笔小鸟动画"></a><br><a href="cases/claude-fable-5-2-crayon-bird-animation.md">Claude Fable 5.2 用代码逐帧画出的蜡笔小鸟动画</a> · 👍 549</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/indiranagar-square-kilometer"><img src="assets/thumbs/indiranagar-square-kilometer.jpg" width="200" alt="One Square Kilometer of Indiranagar"></a><br><a href="cases/indiranagar-square-kilometer.md">One Square Kilometer of Indiranagar</a> · 👍 1.2k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/1980s-miami-open-city"><img src="assets/thumbs/1980s-miami-open-city.jpg" width="200" alt="1980s Miami Open City with Missions"></a><br><a href="cases/1980s-miami-open-city.md">1980s Miami Open City with Missions</a> · 👍 1k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-callable-music-workstation"><img src="assets/thumbs/claude-callable-music-workstation.jpg" width="200" alt="Music Arrangement Workstation Callable by Claude"></a><br><a href="cases/claude-callable-music-workstation.md">Music Arrangement Workstation Callable by Claude</a> · 👍 949</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ambient-workstation-ableton-push"><img src="assets/thumbs/ambient-workstation-ableton-push.jpg" width="200" alt="Ambient Music Workstation with Ableton Push"></a><br><a href="cases/ambient-workstation-ableton-push.md">Ambient Music Workstation with Ableton Push</a> · 👍 896</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/agent-made-research-documentary"><img src="assets/thumbs/agent-made-research-documentary.jpg" width="200" alt="Agent-Made Research Documentary"></a><br><a href="cases/agent-made-research-documentary.md">Agent-Made Research Documentary</a> · 👍 890</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/agent-made-research-documentary"><img src="assets/thumbs/agent-made-research-documentary.jpg" width="200" alt="Agent-Made Research Documentary"></a><br><a href="cases/agent-made-research-documentary.md">Agent-Made Research Documentary</a> · 👍 890</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/frame-by-frame-javascript-animation"><img src="assets/thumbs/frame-by-frame-javascript-animation.jpg" width="200" alt="100-Second Frame-by-Frame JavaScript Animation"></a><br><a href="cases/frame-by-frame-javascript-animation.md">100-Second Frame-by-Frame JavaScript Animation</a> · 👍 827</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-games-collection"><img src="assets/thumbs/three-games-collection.jpg" width="200" alt="Three Games: Saltline, Clockmaker's Heart, Tidewright"></a><br><a href="cases/three-games-collection.md">Three Games: Saltline, Clockmaker's Heart, Tidewright</a> · 👍 800</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/virtual-gallery-article-video"><img src="assets/thumbs/virtual-gallery-article-video.jpg" width="200" alt="Article Turned into a Virtual Gallery Video"></a><br><a href="cases/virtual-gallery-article-video.md">Article Turned into a Virtual Gallery Video</a> · 👍 776</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/90s-toy-commercial-blender-python"><img src="assets/thumbs/90s-toy-commercial-blender-python.jpg" width="200" alt="1990s-Style Toy Commercial in Blender"></a><br><a href="cases/90s-toy-commercial-blender-python.md">1990s-Style Toy Commercial in Blender</a> · 👍 767</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/90s-toy-commercial-blender-python"><img src="assets/thumbs/90s-toy-commercial-blender-python.jpg" width="200" alt="1990s-Style Toy Commercial in Blender"></a><br><a href="cases/90s-toy-commercial-blender-python.md">1990s-Style Toy Commercial in Blender</a> · 👍 767</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-prompt-voxel-destruction-engine"><img src="assets/thumbs/one-prompt-voxel-destruction-engine.jpg" width="200" alt="One-Prompt Voxel Destruction Engine"></a><br><a href="cases/one-prompt-voxel-destruction-engine.md">One-Prompt Voxel Destruction Engine</a> · 👍 748</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-shot-generation-collection"><img src="assets/thumbs/one-shot-generation-collection.jpg" width="200" alt="One-Shot Generation Collection"></a><br><a href="cases/one-shot-generation-collection.md">One-Shot Generation Collection</a> · 👍 742</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/withbassam-claude-fable-5-2-human-evolution"><img src="assets/thumbs/withbassam-claude-fable-5-2-human-evolution.jpg" width="200" alt="Claude Fable 5.2 Short on Human Evolution from Clay to Intelligence"></a><br><a href="cases/withbassam-claude-fable-5-2-human-evolution.md">Claude Fable 5.2 Short on Human Evolution from Clay to Intelligence</a> · 👍 305</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ocarina-style-3d-adventure"><img src="assets/thumbs/ocarina-style-3d-adventure.jpg" width="200" alt="Ocarina of Time-Style 3D Adventure"></a><br><a href="cases/ocarina-style-3d-adventure.md">Ocarina of Time-Style 3D Adventure</a> · 👍 700</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ocarina-style-3d-adventure"><img src="assets/thumbs/ocarina-style-3d-adventure.jpg" width="200" alt="Ocarina of Time-Style 3D Adventure"></a><br><a href="cases/ocarina-style-3d-adventure.md">Ocarina of Time-Style 3D Adventure</a> · 👍 700</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/history-of-writing-animation"><img src="assets/thumbs/history-of-writing-animation.jpg" width="200" alt="The History of Writing Animation"></a><br><a href="cases/history-of-writing-animation.md">The History of Writing Animation</a> · 👍 665</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/metallic-logo-3d-motion"><img src="assets/thumbs/metallic-logo-3d-motion.jpg" width="200" alt="Metallic Logo 3D Motion Graphics"></a><br><a href="cases/metallic-logo-3d-motion.md">Metallic Logo 3D Motion Graphics</a> · 👍 653</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-mechanical-keyboard"><img src="assets/thumbs/blender-mechanical-keyboard.jpg" width="200" alt="Mechanical Keyboard in Blender"></a><br><a href="cases/blender-mechanical-keyboard.md">Mechanical Keyboard in Blender</a> · 👍 562</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-fable-5-2-crayon-bird-animation"><img src="assets/thumbs/claude-fable-5-2-crayon-bird-animation.jpg" width="200" alt="Claude Fable 5.2 用代码逐帧画出的蜡笔小鸟动画"></a><br><a href="cases/claude-fable-5-2-crayon-bird-animation.md">Claude Fable 5.2 用代码逐帧画出的蜡笔小鸟动画</a> · 👍 548</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/reverse-scooby-doo-game"><img src="assets/thumbs/reverse-scooby-doo-game.jpg" width="200" alt="Reverse Scooby-Doo: Scare Off the Kids"></a><br><a href="cases/reverse-scooby-doo-game.md">Reverse Scooby-Doo: Scare Off the Kids</a> · 👍 519</td>
@@ -102,14 +102,17 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spud-smash"><img src="assets/thumbs/spud-smash.jpg" width="200" alt="SPUD SMASH"></a><br><a href="cases/spud-smash.md">SPUD SMASH</a> · 👍 130</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stefan-fable-5-2-starry-night-blender"><img src="assets/thumbs/stefan-fable-5-2-starry-night-blender.jpg" width="200" alt="Fable 5.2 Painted Starry Night in 3D"></a><br><a href="cases/stefan-fable-5-2-starry-night-blender.md">Fable 5.2 Painted Starry Night in 3D</a> · 👍 77</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blackout-2d-threejs-animation"><img src="assets/thumbs/blackout-2d-threejs-animation.jpg" width="200" alt="Blackout: 79-Second 2D Animation in Three.js"></a><br><a href="cases/blackout-2d-threejs-animation.md">Blackout: 79-Second 2D Animation in Three.js</a> · 👍 116</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/code-generated-3d-sailboat-page"><img src="assets/thumbs/code-generated-3d-sailboat-page.jpg" width="200" alt="Code-Generated 3D Sailboat Web Page"></a><br><a href="cases/code-generated-3d-sailboat-page.md">Code-Generated 3D Sailboat Web Page</a> · 👍 111</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pirate-ship-across-the-ocean"><img src="assets/thumbs/pirate-ship-across-the-ocean.jpg" width="200" alt="Pirate Ship Sailing Across the Ocean"></a><br><a href="cases/pirate-ship-across-the-ocean.md">Pirate Ship Sailing Across the Ocean</a> · 👍 110</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/llm-explainer-motion-graphics"><img src="assets/thumbs/llm-explainer-motion-graphics.jpg" width="200" alt="Explaining LLMs in 50 Seconds of Motion Graphics"></a><br><a href="cases/llm-explainer-motion-graphics.md">Explaining LLMs in 50 Seconds of Motion Graphics</a> · 👍 100</td>
 </tr>
 </table>
 
-## Comparisons (30)
+## Comparisons (31)
 
 Claude Fable 5.2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -157,6 +160,7 @@ Claude Fable 5.2 side by side with other models. Each comparison also appears in
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Gummy Bear Bartender"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.md">Fable 5.2 vs MiniMax M4: Gummy Bear Bartender</a> · 👍 65</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nftchen-minimax-m4-vs-fable-5-2-b300"><img src="assets/thumbs/nftchen-minimax-m4-vs-fable-5-2-b300.jpg" width="200" alt="MiniMax M4 与 Claude Fable 5.2 用代码讲述 B300 芯片诞生"></a><br><a href="comparisons/nftchen-minimax-m4-vs-fable-5-2-b300.md">MiniMax M4 与 Claude Fable 5.2 用代码讲述 B300 芯片诞生</a> · 👍 81</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2128754123722104964"><img src="assets/thumbs/gapscan-cmp-2128754123722104964.jpg" width="200" alt="Opus 5.5 vs MiniMax M4 vs Fable 5.2: I DID NOT EXPECT MINIMAX M4 TO HUMBLE OPUS 5.5 LIKE THIS"></a><br><a href="comparisons/gapscan-cmp-2128754123722104964.md">Opus 5.5 vs MiniMax M4 vs Fable 5.2: I DID NOT EXPECT MINIMAX M4 TO HUMBLE OPUS 5.5 LIKE THIS</a> · 👍 91</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
 </tr>
