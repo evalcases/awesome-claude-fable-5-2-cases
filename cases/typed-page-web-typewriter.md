@@ -13,9 +13,9 @@ typed.page, a web typewriter with paper, ribbon and a writing timer.
 
 ## Output
 
-[![typed.page Web Typewriter](https://files.evalcases.com/cases/typed-page-web-typewriter/cover-21a8452ffbad.jpg)](https://www.evalcases.com/cases/typed-page-web-typewriter)
+[![typed.page Web Typewriter — watch on EvalCases](https://files.evalcases.com/cases/typed-page-web-typewriter/x-image-cccda363477e.jpg)](https://www.evalcases.com/cases/typed-page-web-typewriter)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/typed-page-web-typewriter)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/typed-page-web-typewriter)
 
 **Note:** Via @clairevo on X.
 

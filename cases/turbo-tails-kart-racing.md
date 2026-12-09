@@ -13,9 +13,9 @@ Turbo Tails, a browser kart racer with drifting and item pickups.
 
 ## Output
 
-[![Turbo Tails Browser Kart Racing](https://files.evalcases.com/cases/turbo-tails-kart-racing/cover-84720df95f52.jpg)](https://www.evalcases.com/cases/turbo-tails-kart-racing)
+[![Turbo Tails Browser Kart Racing — watch on EvalCases](https://files.evalcases.com/cases/turbo-tails-kart-racing/x-image-a1df6c3a365d.jpg)](https://www.evalcases.com/cases/turbo-tails-kart-racing)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/turbo-tails-kart-racing)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/turbo-tails-kart-racing)
 
 **Note:** Via @petergyang on X.
 

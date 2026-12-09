@@ -14,9 +14,9 @@ An existing Three.js apartment scene rebuilt in Blender by Claude driving the Bl
 
 ## Output
 
-[![Three.js Apartment Recreated in Blender](../assets/threejs-apartment-recreated-in-blender.jpg)](https://www.evalcases.com/cases/threejs-apartment-recreated-in-blender)
+[![Three.js Apartment Recreated in Blender — watch on EvalCases](../assets/threejs-apartment-recreated-in-blender.jpg)](https://www.evalcases.com/cases/threejs-apartment-recreated-in-blender)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/threejs-apartment-recreated-in-blender)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/threejs-apartment-recreated-in-blender)
 
 **Note:** Via @MengTo on X.
 
