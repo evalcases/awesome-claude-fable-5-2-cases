@@ -13,9 +13,9 @@ A 20-second coded travel promo for Kyoto's Fushimi Inari shrine.
 
 ## Output
 
-[![Fushimi Inari Coded Travel Promo](../assets/fushimi-inari-travel-promo.jpg)](https://www.evalcases.com/cases/fushimi-inari-travel-promo)
+[![Fushimi Inari Coded Travel Promo — watch on VibeBench](../assets/fushimi-inari-travel-promo.jpg)](https://www.evalcases.com/cases/fushimi-inari-travel-promo)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/fushimi-inari-travel-promo)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fushimi-inari-travel-promo)
 
 **Note:** Via @petergyang on X.
 

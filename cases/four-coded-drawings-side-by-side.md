@@ -13,9 +13,9 @@ Four coded drawings shown as side-by-side animations.
 
 ## Output
 
-[![Four Coded Drawings Side by Side](https://files.evalcases.com/cases/four-coded-drawings-side-by-side/cover-936f87318acf.jpg)](https://www.evalcases.com/cases/four-coded-drawings-side-by-side)
+[![Four Coded Drawings Side by Side — watch on VibeBench](https://files.evalcases.com/cases/four-coded-drawings-side-by-side/x-image-d07e53b3853a.jpg)](https://www.evalcases.com/cases/four-coded-drawings-side-by-side)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/four-coded-drawings-side-by-side)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/four-coded-drawings-side-by-side)
 
 **Note:** Via @chetaslua on X.
 

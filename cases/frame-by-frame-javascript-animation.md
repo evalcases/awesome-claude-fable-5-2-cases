@@ -13,9 +13,9 @@ A roughly 100-second animation drawn frame by frame in JavaScript.
 
 ## Output
 
-[![100-Second Frame-by-Frame JavaScript Animation](https://files.evalcases.com/cases/frame-by-frame-javascript-animation/cover-710efe54d953.jpg)](https://www.evalcases.com/cases/frame-by-frame-javascript-animation)
+[![100-Second Frame-by-Frame JavaScript Animation — watch on VibeBench](https://files.evalcases.com/cases/frame-by-frame-javascript-animation/x-image-762bc40edd9e.jpg)](https://www.evalcases.com/cases/frame-by-frame-javascript-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/frame-by-frame-javascript-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/frame-by-frame-javascript-animation)
 
 **Note:** Via @kevin_t_ngo on X.
 

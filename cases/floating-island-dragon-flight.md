@@ -13,9 +13,9 @@ A dragon leaps off a floating island to test camera angles and flight feel.
 
 ## Output
 
-[![Dragon Flight off a Floating Island](../assets/floating-island-dragon-flight.jpg)](https://www.evalcases.com/cases/floating-island-dragon-flight)
+[![Dragon Flight off a Floating Island — watch on VibeBench](../assets/floating-island-dragon-flight.jpg)](https://www.evalcases.com/cases/floating-island-dragon-flight)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/floating-island-dragon-flight)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/floating-island-dragon-flight)
 
 **Note:** Via @ForwardEditor on X.
 

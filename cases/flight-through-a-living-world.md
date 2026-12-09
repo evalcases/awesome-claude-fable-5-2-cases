@@ -13,9 +13,9 @@ A coded flight through a living, animated world.
 
 ## Output
 
-[![Flight Through a Living World](https://files.evalcases.com/cases/flight-through-a-living-world/cover-914147833fc3.jpg)](https://www.evalcases.com/cases/flight-through-a-living-world)
+[![Flight Through a Living World — watch on VibeBench](https://files.evalcases.com/cases/flight-through-a-living-world/x-image-a2b82ad10a3e.jpg)](https://www.evalcases.com/cases/flight-through-a-living-world)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/flight-through-a-living-world)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/flight-through-a-living-world)
 
 **Note:** Via @LexnLin on X.
 

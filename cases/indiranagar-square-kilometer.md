@@ -13,9 +13,9 @@ A 3D model of one square kilometer of Indiranagar in Bengaluru, India.
 
 ## Output
 
-[![One Square Kilometer of Indiranagar](https://files.evalcases.com/cases/indiranagar-square-kilometer/cover-d4f4f2e56cac.jpg)](https://www.evalcases.com/cases/indiranagar-square-kilometer)
+[![One Square Kilometer of Indiranagar — watch on VibeBench](https://files.evalcases.com/cases/indiranagar-square-kilometer/x-image-b0ab57a8bf4d.jpg)](https://www.evalcases.com/cases/indiranagar-square-kilometer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/indiranagar-square-kilometer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/indiranagar-square-kilometer)
 
 **Note:** Via @anshu4321 on X.
 
