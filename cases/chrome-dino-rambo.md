@@ -13,9 +13,9 @@ Chrome's offline dinosaur reimagined as an armed Rambo-style 3D action game.
 
 ## Output
 
-[![Chrome Dinosaur Becomes Rambo](https://files.evalcases.com/cases/chrome-dino-rambo/cover-d4f4f2e56cac.jpg)](https://www.evalcases.com/cases/chrome-dino-rambo)
+[![Chrome Dinosaur Becomes Rambo — watch on VibeBench](https://files.evalcases.com/cases/chrome-dino-rambo/x-image-9cd178f7d174.jpg)](https://www.evalcases.com/cases/chrome-dino-rambo)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/chrome-dino-rambo)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chrome-dino-rambo)
 
 **Note:** Via @noclipepe on X.
 

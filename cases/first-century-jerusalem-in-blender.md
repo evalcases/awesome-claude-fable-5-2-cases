@@ -14,9 +14,9 @@ A first-century Jerusalem neighborhood reconstructed in Blender.
 
 ## Output
 
-[![First-Century Jerusalem in Blender](https://files.evalcases.com/cases/first-century-jerusalem-in-blender/cover-cbfa73c2589d.jpg)](https://www.evalcases.com/cases/first-century-jerusalem-in-blender)
+[![First-Century Jerusalem in Blender — watch on VibeBench](https://files.evalcases.com/cases/first-century-jerusalem-in-blender/x-image-feda63f207ef.jpg)](https://www.evalcases.com/cases/first-century-jerusalem-in-blender)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/first-century-jerusalem-in-blender)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/first-century-jerusalem-in-blender)
 
 **Note:** Via @kplikethebird on X.
 

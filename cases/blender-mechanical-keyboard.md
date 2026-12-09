@@ -14,9 +14,9 @@ A mechanical keyboard modeled in Blender by the agent, finished with a close-up 
 
 ## Output
 
-[![Mechanical Keyboard in Blender](https://files.evalcases.com/cases/blender-mechanical-keyboard/cover-c68583d0997b.jpg)](https://www.evalcases.com/cases/blender-mechanical-keyboard)
+[![Mechanical Keyboard in Blender — watch on VibeBench](https://files.evalcases.com/cases/blender-mechanical-keyboard/x-image-c13d7ed32b66.jpg)](https://www.evalcases.com/cases/blender-mechanical-keyboard)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-mechanical-keyboard)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-mechanical-keyboard)
 
 **Note:** Via @MrTacticalX on X.
 

@@ -13,9 +13,9 @@ A browser obstacle-course party game prototype in the style of Fall Guys.
 
 ## Output
 
-[![Fall Guys-Style Obstacle Course](https://files.evalcases.com/cases/fall-guys-style-obstacle-course/cover-6c0781b9c698.jpg)](https://www.evalcases.com/cases/fall-guys-style-obstacle-course)
+[![Fall Guys-Style Obstacle Course — watch on VibeBench](https://files.evalcases.com/cases/fall-guys-style-obstacle-course/x-image-bb4b1adb74f3.jpg)](https://www.evalcases.com/cases/fall-guys-style-obstacle-course)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/fall-guys-style-obstacle-course)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fall-guys-style-obstacle-course)
 
 **Note:** Via @MatthewBerman on X.
 

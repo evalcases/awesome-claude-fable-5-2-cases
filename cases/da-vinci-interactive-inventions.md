@@ -13,9 +13,9 @@ A PDF of Leonardo da Vinci's manuscripts turned into interactive invention model
 
 ## Output
 
-[![Da Vinci's Manuscripts as Interactive Inventions](https://files.evalcases.com/cases/da-vinci-interactive-inventions/cover-a065ee2ac543.jpg)](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
+[![Da Vinci's Manuscripts as Interactive Inventions — watch on VibeBench](https://files.evalcases.com/cases/da-vinci-interactive-inventions/x-image-b3f5f69fd299.jpg)](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
 
 **Note:** Via @alexalbert__ on X.
 

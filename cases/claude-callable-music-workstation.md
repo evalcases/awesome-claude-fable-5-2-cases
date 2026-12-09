@@ -13,9 +13,9 @@ A music arrangement workstation whose tracks and instruments Claude can drive th
 
 ## Output
 
-[![Music Arrangement Workstation Callable by Claude](https://files.evalcases.com/cases/claude-callable-music-workstation/cover-fe91acb37603.jpg)](https://www.evalcases.com/cases/claude-callable-music-workstation)
+[![Music Arrangement Workstation Callable by Claude — watch on VibeBench](https://files.evalcases.com/cases/claude-callable-music-workstation/x-image-908cfc2e3269.jpg)](https://www.evalcases.com/cases/claude-callable-music-workstation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/claude-callable-music-workstation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/claude-callable-music-workstation)
 
 **Note:** Via @The_Alex on X.
 

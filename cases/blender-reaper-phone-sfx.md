@@ -14,9 +14,9 @@ Phone recordings processed in Reaper into sound effects for a Blender 3D sequenc
 
 ## Output
 
-[![Blender x Reaper: Phone-Recorded Sound Effects](https://files.evalcases.com/cases/blender-reaper-phone-sfx/cover-60a9c01c1891.jpg)](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
+[![Blender x Reaper: Phone-Recorded Sound Effects — watch on VibeBench](https://files.evalcases.com/cases/blender-reaper-phone-sfx/x-image-02932970cb32.jpg)](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-reaper-phone-sfx)
 
 **Note:** Via @AmirMushich on X.
 

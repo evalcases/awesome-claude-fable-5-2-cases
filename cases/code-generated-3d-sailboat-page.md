@@ -13,9 +13,9 @@ A web page presenting a 3D sailboat modeled entirely in code.
 
 ## Output
 
-[![Code-Generated 3D Sailboat Web Page](https://files.evalcases.com/cases/code-generated-3d-sailboat-page/cover-3dbc62cf37ca.jpg)](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
+[![Code-Generated 3D Sailboat Web Page — watch on VibeBench](https://files.evalcases.com/cases/code-generated-3d-sailboat-page/x-image-20303a2b99d3.jpg)](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/code-generated-3d-sailboat-page)
 
 **Note:** Via @marcthecreatorr on X.
 

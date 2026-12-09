@@ -21,9 +21,9 @@ Use subagents and critics to build and verify each part. Make sure it looks incr
 
 ## Output
 
-[![Bugatti Tourbillon Blender Car Film](../assets/bugatti-tourbillon-blender-film.jpg)](https://www.evalcases.com/cases/bugatti-tourbillon-blender-film)
+[![Bugatti Tourbillon Blender Car Film — watch on VibeBench](../assets/bugatti-tourbillon-blender-film.jpg)](https://www.evalcases.com/cases/bugatti-tourbillon-blender-film)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/bugatti-tourbillon-blender-film)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/bugatti-tourbillon-blender-film)
 
 **Note:** Via @xikhar on X.
 

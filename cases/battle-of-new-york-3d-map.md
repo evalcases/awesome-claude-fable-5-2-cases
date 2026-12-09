@@ -13,9 +13,9 @@ The Avengers' Battle of New York replayed on an interactive 3D map of Manhattan.
 
 ## Output
 
-[![Battle of New York on a 3D Map](https://files.evalcases.com/cases/battle-of-new-york-3d-map/cover-ba5bb89b2899.jpg)](https://www.evalcases.com/cases/battle-of-new-york-3d-map)
+[![Battle of New York on a 3D Map — watch on VibeBench](https://files.evalcases.com/cases/battle-of-new-york-3d-map/x-image-6e9ae6ea25ed.jpg)](https://www.evalcases.com/cases/battle-of-new-york-3d-map)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/battle-of-new-york-3d-map)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/battle-of-new-york-3d-map)
 
 **Note:** Via @hammer_mt on X.
 

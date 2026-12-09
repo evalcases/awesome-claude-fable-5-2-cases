@@ -13,9 +13,11 @@ A set of first-attempt browser games, including first-person shooters, kept as g
 
 ## Output
 
-[![First-Version Game Examples, Including FPS](https://files.evalcases.com/cases/first-version-fps-examples/cover-098bc0451796.jpg)](https://www.evalcases.com/cases/first-version-fps-examples)
+[![First-Version Game Examples, Including FPS](https://files.evalcases.com/cases/first-version-fps-examples/x-image-7cebfad8a356.jpg)](https://www.evalcases.com/cases/first-version-fps-examples)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/first-version-fps-examples)
+[![First-Version Game Examples, Including FPS](https://files.evalcases.com/cases/first-version-fps-examples/x-image-7fb523ccca9b.jpg)](https://www.evalcases.com/cases/first-version-fps-examples)
+
+[![First-Version Game Examples, Including FPS](https://files.evalcases.com/cases/first-version-fps-examples/x-image-179a11e02563.jpg)](https://www.evalcases.com/cases/first-version-fps-examples)
 
 **Note:** Via @felixrieseberg on X.
 

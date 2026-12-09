@@ -13,9 +13,9 @@ Feed the Backrooms, a 3D game where the player is the monster.
 
 ## Output
 
-[![Feed the Backrooms](https://files.evalcases.com/cases/feed-the-backrooms/cover-845fde1dfb10.jpg)](https://www.evalcases.com/cases/feed-the-backrooms)
+[![Feed the Backrooms — watch on VibeBench](https://files.evalcases.com/cases/feed-the-backrooms/x-image-34b4534e0e7d.jpg)](https://www.evalcases.com/cases/feed-the-backrooms)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/feed-the-backrooms)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/feed-the-backrooms)
 
 **Note:** Via @LexnLin on X.
 
