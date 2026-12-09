@@ -14,9 +14,9 @@ The Edge, a 13-shot short film made by combining Blender with web rendering.
 
 ## Output
 
-[![The Edge: A 13-Shot Short Film](https://files.evalcases.com/cases/the-edge-13-shot-film/cover-f7aa73469a08.jpg)](https://www.evalcases.com/cases/the-edge-13-shot-film)
+[![The Edge: A 13-Shot Short Film — watch on EvalCases](https://files.evalcases.com/cases/the-edge-13-shot-film/x-image-a572328f0d41.jpg)](https://www.evalcases.com/cases/the-edge-13-shot-film)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/the-edge-13-shot-film)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/the-edge-13-shot-film)
 
 **Note:** Via @rileybrown on X.
 

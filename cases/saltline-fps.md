@@ -13,9 +13,9 @@ Saltline, a browser first-person shooter.
 
 ## Output
 
-[![Saltline First-Person Shooter](https://files.evalcases.com/cases/saltline-fps/cover-ea049936309c.jpg)](https://www.evalcases.com/cases/saltline-fps)
+[![Saltline First-Person Shooter — watch on EvalCases](https://files.evalcases.com/cases/saltline-fps/x-image-fdf8d903c137.jpg)](https://www.evalcases.com/cases/saltline-fps)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/saltline-fps)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/saltline-fps)
 
 **Note:** Via @felixrieseberg on X.
 
