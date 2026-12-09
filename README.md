@@ -8,7 +8,7 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench
 **Released:** 2026-11-09  
 **On VibeBench:** https://www.evalcases.com/models/claude-fable-5-2
 
-## Cases (65)
+## Cases (83)
 
 <table>
 <tr>
@@ -109,17 +109,43 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/llm-explainer-motion-graphics"><img src="assets/thumbs/llm-explainer-motion-graphics.jpg" width="200" alt="Explaining LLMs in 50 Seconds of Motion Graphics"></a><br><a href="cases/llm-explainer-motion-graphics.md">Explaining LLMs in 50 Seconds of Motion Graphics</a> · 👍 100</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fall-guys-style-obstacle-course"><img src="assets/thumbs/fall-guys-style-obstacle-course.jpg" width="200" alt="Fall Guys-Style Obstacle Course"></a><br><a href="cases/fall-guys-style-obstacle-course.md">Fall Guys-Style Obstacle Course</a> · 👍 99</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/feed-the-backrooms"><img src="assets/thumbs/feed-the-backrooms.jpg" width="200" alt="Feed the Backrooms"></a><br><a href="cases/feed-the-backrooms.md">Feed the Backrooms</a> · 👍 96</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fushimi-inari-travel-promo"><img src="assets/thumbs/fushimi-inari-travel-promo.jpg" width="200" alt="Fushimi Inari Coded Travel Promo"></a><br><a href="cases/fushimi-inari-travel-promo.md">Fushimi Inari Coded Travel Promo</a> · 👍 87</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise"><img src="assets/thumbs/photoreal-threejs-ocean-sunset-to-sunrise.jpg" width="200" alt="Photo-Real Three.js Ocean, Sunset to Sunrise"></a><br><a href="cases/photoreal-threejs-ocean-sunset-to-sunrise.md">Photo-Real Three.js Ocean, Sunset to Sunrise</a> · 👍 81</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/quadrille-browser-spreadsheet"><img src="assets/thumbs/quadrille-browser-spreadsheet.jpg" width="200" alt="Quadrille: Excel-Style Spreadsheet in the Browser"></a><br><a href="cases/quadrille-browser-spreadsheet.md">Quadrille: Excel-Style Spreadsheet in the Browser</a> · 👍 81</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interchange-logo-exploration"><img src="assets/thumbs/interchange-logo-exploration.jpg" width="200" alt="20 Logos for the Fictional Group Interchange"></a><br><a href="cases/interchange-logo-exploration.md">20 Logos for the Fictional Group Interchange</a> · 👍 77</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vancouver-birds-eye-view"><img src="assets/thumbs/vancouver-birds-eye-view.jpg" width="200" alt="Bird's-Eye View of Vancouver"></a><br><a href="cases/vancouver-birds-eye-view.md">Bird's-Eye View of Vancouver</a> · 👍 72</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/photon-online-image-editor"><img src="assets/thumbs/photon-online-image-editor.jpg" width="200" alt="Photon: Photoshop-Style Image Editor"></a><br><a href="cases/photon-online-image-editor.md">Photon: Photoshop-Style Image Editor</a> · 👍 64</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/webgl-bullet-through-water-balloon"><img src="assets/thumbs/webgl-bullet-through-water-balloon.jpg" width="200" alt="WebGL Bullet Through a Water Balloon"></a><br><a href="cases/webgl-bullet-through-water-balloon.md">WebGL Bullet Through a Water Balloon</a> · 👍 64</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/talkable-3d-european-village"><img src="assets/thumbs/talkable-3d-european-village.jpg" width="200" alt="3D European Village with Talkable Residents"></a><br><a href="cases/talkable-3d-european-village.md">3D European Village with Talkable Residents</a> · 👍 61</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kestrel-windows-timeline-editor"><img src="assets/thumbs/kestrel-windows-timeline-editor.jpg" width="200" alt="Kestrel: Local Timeline Editor for Windows"></a><br><a href="cases/kestrel-windows-timeline-editor.md">Kestrel: Local Timeline Editor for Windows</a> · 👍 56</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vowlorn-dark-rpg"><img src="assets/thumbs/vowlorn-dark-rpg.jpg" width="200" alt="VOWLORN: A Dark RPG Made in Code"></a><br><a href="cases/vowlorn-dark-rpg.md">VOWLORN: A Dark RPG Made in Code</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/agentsky-point-light-film"><img src="assets/thumbs/agentsky-point-light-film.jpg" width="200" alt="AgentSky Point-Light 3D Film"></a><br><a href="cases/agentsky-point-light-film.md">AgentSky Point-Light 3D Film</a> · 👍 45</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/first-century-jerusalem-in-blender"><img src="assets/thumbs/first-century-jerusalem-in-blender.jpg" width="200" alt="First-Century Jerusalem in Blender"></a><br><a href="cases/first-century-jerusalem-in-blender.md">First-Century Jerusalem in Blender</a> · 👍 42</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/battle-of-new-york-3d-map"><img src="assets/thumbs/battle-of-new-york-3d-map.jpg" width="200" alt="Battle of New York on a 3D Map"></a><br><a href="cases/battle-of-new-york-3d-map.md">Battle of New York on a 3D Map</a> · 👍 26</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-speed-lights-bell"><img src="assets/thumbs/pelican-bicycle-speed-lights-bell.jpg" width="200" alt="Bicycling Pelican with Speed, Lights and Bell"></a><br><a href="cases/pelican-bicycle-speed-lights-bell.md">Bicycling Pelican with Speed, Lights and Bell</a> · 👍 24</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bugatti-tourbillon-blender-film"><img src="assets/thumbs/bugatti-tourbillon-blender-film.jpg" width="200" alt="Bugatti Tourbillon Blender Car Film"></a><br><a href="cases/bugatti-tourbillon-blender-film.md">Bugatti Tourbillon Blender Car Film</a> · 👍 15</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sabertooth-hunting-bison-animation"><img src="assets/thumbs/sabertooth-hunting-bison-animation.jpg" width="200" alt="Saber-Toothed Tiger Hunting Bison"></a><br><a href="cases/sabertooth-hunting-bison-animation.md">Saber-Toothed Tiger Hunting Bison</a> · 👍 14</td>
 </tr>
 </table>
 
-## Comparisons (31)
+## Comparisons (45)
 
 Claude Fable 5.2 side by side with other models. Each comparison also appears in the other models' repos.
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fishslop-aquarium-game"><img src="assets/thumbs/fishslop-aquarium-game.jpg" width="200" alt="Fishslop Aquarium Game: Fable vs Opus"></a><br><a href="comparisons/fishslop-aquarium-game.md">Fishslop Aquarium Game: Fable vs Opus</a> · 👍 2.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-python-muscle-car-desert"><img src="assets/thumbs/woman-python-muscle-car-desert.jpg" width="200" alt="Woman, Python, and Muscle Car in the Desert"></a><br><a href="comparisons/woman-python-muscle-car-desert.md">Woman, Python, and Muscle Car in the Desert</a> · 👍 2k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fishslop-aquarium-game"><img src="assets/thumbs/fishslop-aquarium-game.jpg" width="200" alt="Fishslop Aquarium Game: Fable vs Opus"></a><br><a href="comparisons/fishslop-aquarium-game.md">Fishslop Aquarium Game: Fable vs Opus</a> · 👍 2.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/glass-swimming-pool-fable-vs-opus"><img src="assets/thumbs/glass-swimming-pool-fable-vs-opus.jpg" width="200" alt="Glass Swimming Pool: Fable vs Opus"></a><br><a href="comparisons/glass-swimming-pool-fable-vs-opus.md">Glass Swimming Pool: Fable vs Opus</a> · 👍 1.5k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-threejs-scene-vs-fable"><img src="assets/thumbs/astra-threejs-scene-vs-fable.jpg" width="200" alt="Three.js Scene vs Fable 5.2"></a><br><a href="comparisons/astra-threejs-scene-vs-fable.md">Three.js Scene vs Fable 5.2</a> · 👍 1.4k</td>
 </tr>
@@ -139,30 +165,52 @@ Claude Fable 5.2 side by side with other models. Each comparison also appears in
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rio-above-the-clouds-film-comparison"><img src="assets/thumbs/rio-above-the-clouds-film-comparison.jpg" width="200" alt="Rio Above the Clouds Film Comparison"></a><br><a href="comparisons/rio-above-the-clouds-film-comparison.md">Rio Above the Clouds Film Comparison</a> · 👍 344</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zombie-eagle-blender-astra-vs-fable"><img src="assets/thumbs/zombie-eagle-blender-astra-vs-fable.jpg" width="200" alt="Zombie Eagle in Blender: GPT-6 Astra vs Fable"></a><br><a href="comparisons/zombie-eagle-blender-astra-vs-fable.md">Zombie Eagle in Blender: GPT-6 Astra vs Fable</a> · 👍 304</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/crown-between-continents-comparison"><img src="assets/thumbs/crown-between-continents-comparison.jpg" width="200" alt="The Crown Between Continents — GLM-5.4 vs Fable 5.2"></a><br><a href="comparisons/crown-between-continents-comparison.md">The Crown Between Continents — GLM-5.4 vs Fable 5.2</a> · 👍 283</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-family-voxel-city-four-way"><img src="assets/thumbs/claude-family-voxel-city-four-way.jpg" width="200" alt="Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词"></a><br><a href="comparisons/claude-family-voxel-city-four-way.md">Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词</a> · 👍 106</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-family-voxel-city-four-way"><img src="assets/thumbs/claude-family-voxel-city-four-way.jpg" width="200" alt="Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词"></a><br><a href="comparisons/claude-family-voxel-city-four-way.md">Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词</a> · 👍 106</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stick-figure-fight-fable-vs-opus"><img src="assets/thumbs/stick-figure-fight-fable-vs-opus.jpg" width="200" alt="15-Second Stick-Figure Fight"></a><br><a href="comparisons/stick-figure-fight-fable-vs-opus.md">15-Second Stick-Figure Fight</a> · 👍 187</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2128602519500918910"><img src="assets/thumbs/gapscan-cmp-2128602519500918910.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs Fable 5.2: Arbela (Arena) vs Gemini 4 Neon vs MiniMax M4 vs Claude Fable 5.2"></a><br><a href="comparisons/gapscan-cmp-2128602519500918910.md">MiniMax M4 vs Gemini 4 Neon vs Fable 5.2: Arbela (Arena) vs Gemini 4 Neon vs MiniMax M4 vs Claude Fable 5.2</a> · 👍 118</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/horse-galloping-water-comparison"><img src="assets/thumbs/horse-galloping-water-comparison.jpg" width="200" alt="Horse Galloping Through Water Comparison"></a><br><a href="comparisons/horse-galloping-water-comparison.md">Horse Galloping Through Water Comparison</a> · 👍 164</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-openmotion-promo-film"><img src="assets/thumbs/astra-openmotion-promo-film.jpg" width="200" alt="OpenMotion Promo Film"></a><br><a href="comparisons/astra-openmotion-promo-film.md">OpenMotion Promo Film</a> · 👍 157</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-openmotion-promo-film"><img src="assets/thumbs/astra-openmotion-promo-film.jpg" width="200" alt="OpenMotion Promo Film"></a><br><a href="comparisons/astra-openmotion-promo-film.md">OpenMotion Promo Film</a> · 👍 157</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/up-house-test-comparison"><img src="assets/thumbs/up-house-test-comparison.jpg" width="200" alt="Up House Test Comparison"></a><br><a href="comparisons/up-house-test-comparison.md">Up House Test Comparison</a> · 👍 147</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/same-prompt-fable-vs-gemini-carbon"><img src="assets/thumbs/same-prompt-fable-vs-gemini-carbon.jpg" width="200" alt="Same Prompt: Fable 5.2 vs Gemini 4 Carbon"></a><br><a href="comparisons/same-prompt-fable-vs-gemini-carbon.md">Same Prompt: Fable 5.2 vs Gemini 4 Carbon</a> · 👍 135</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison"><img src="assets/thumbs/pelican-zebra-horse-svg-comparison.jpg" width="200" alt="Pelican on a Zebra on a Horse SVG"></a><br><a href="comparisons/pelican-zebra-horse-svg-comparison.md">Pelican on a Zebra on a Horse SVG</a> · 👍 133</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stickman-vs-cursor-comparison"><img src="assets/thumbs/stickman-vs-cursor-comparison.jpg" width="200" alt="Stickman vs Cursor Animation"></a><br><a href="comparisons/stickman-vs-cursor-comparison.md">Stickman vs Cursor Animation</a> · 👍 133</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="assets/thumbs/build-an-engine-four-models.jpg" width="200" alt="Build an Engine: Four-Model Comparison"></a><br><a href="comparisons/build-an-engine-four-models.md">Build an Engine: Four-Model Comparison</a> · 👍 121</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · 👍 121</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fable-5-2-vs-gpt-6-2-astra-spitfire"><img src="assets/thumbs/fable-5-2-vs-gpt-6-2-astra-spitfire.jpg" width="200" alt="Spitfire: Claude Fable 5.2 vs GPT-6.2 Astra"></a><br><a href="comparisons/fable-5-2-vs-gpt-6-2-astra-spitfire.md">Spitfire: Claude Fable 5.2 vs GPT-6.2 Astra</a> · 👍 73</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-3d-chrome-dino"><img src="assets/thumbs/astra-3d-chrome-dino.jpg" width="200" alt="3D Chrome Dino"></a><br><a href="comparisons/astra-3d-chrome-dino.md">3D Chrome Dino</a> · 👍 114</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Gummy Bear Bartender"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.md">Fable 5.2 vs MiniMax M4: Gummy Bear Bartender</a> · 👍 65</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Gummy Bear Bartender"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.md">Fable 5.2 vs MiniMax M4: Gummy Bear Bartender</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nftchen-minimax-m4-vs-fable-5-2-b300"><img src="assets/thumbs/nftchen-minimax-m4-vs-fable-5-2-b300.jpg" width="200" alt="MiniMax M4 与 Claude Fable 5.2 用代码讲述 B300 芯片诞生"></a><br><a href="comparisons/nftchen-minimax-m4-vs-fable-5-2-b300.md">MiniMax M4 与 Claude Fable 5.2 用代码讲述 B300 芯片诞生</a> · 👍 81</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2128754123722104964"><img src="assets/thumbs/gapscan-cmp-2128754123722104964.jpg" width="200" alt="Opus 5.5 vs MiniMax M4 vs Fable 5.2: I DID NOT EXPECT MINIMAX M4 TO HUMBLE OPUS 5.5 LIKE THIS"></a><br><a href="comparisons/gapscan-cmp-2128754123722104964.md">Opus 5.5 vs MiniMax M4 vs Fable 5.2: I DID NOT EXPECT MINIMAX M4 TO HUMBLE OPUS 5.5 LIKE THIS</a> · 👍 91</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fable-5-2-vs-opus-5-5-battleship"><img src="assets/thumbs/fable-5-2-vs-opus-5-5-battleship.jpg" width="200" alt="Battleship: Claude Fable 5.2 vs Claude Opus 5.5"></a><br><a href="comparisons/fable-5-2-vs-opus-5-5-battleship.md">Battleship: Claude Fable 5.2 vs Claude Opus 5.5</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Mushroom Mailman Pip"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman.md">Fable 5.2 vs MiniMax M4: Mushroom Mailman Pip</a> · 👍 55</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/single-cylinder-engine-comparison"><img src="assets/thumbs/single-cylinder-engine-comparison.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/single-cylinder-engine-comparison.md">Single-Cylinder Engine Cross-Section</a> · 👍 91</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2129682301345034675"><img src="assets/thumbs/gapscan-cmp-2129682301345034675.jpg" width="200" alt="MiniMax M4 vs Fable 5.2 vs GPT-6.2 Sol: MiniMax M4 vs Grok 4.7 vs GPT-6.2 Sol vs Fable 5.2"></a><br><a href="comparisons/gapscan-cmp-2129682301345034675.md">MiniMax M4 vs Fable 5.2 vs GPT-6.2 Sol: MiniMax M4 vs Grok 4.7 vs GPT-6.2 Sol vs Fable 5.2</a> · 👍 52</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-gta-game-attempt"><img src="assets/thumbs/astra-gta-game-attempt.jpg" width="200" alt="GTA Game Attempt"></a><br><a href="comparisons/astra-gta-game-attempt.md">GTA Game Attempt</a> · 👍 81</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desert-horse-gallop-comparison"><img src="assets/thumbs/desert-horse-gallop-comparison.jpg" width="200" alt="Desert Horse Gallop Comparison"></a><br><a href="comparisons/desert-horse-gallop-comparison.md">Desert Horse Gallop Comparison</a> · 👍 77</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-single-cylinder-engine"><img src="assets/thumbs/astra-single-cylinder-engine.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/astra-single-cylinder-engine.md">Single-Cylinder Engine Cross-Section</a> · 👍 74</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neural-walker-evolution-comparison"><img src="assets/thumbs/neural-walker-evolution-comparison.jpg" width="200" alt="Neural Network Walkers Learning to Walk"></a><br><a href="comparisons/neural-walker-evolution-comparison.md">Neural Network Walkers Learning to Walk</a> · 👍 68</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-blender-motion-vs-fable"><img src="assets/thumbs/astra-blender-motion-vs-fable.jpg" width="200" alt="Blender Motion Test vs Fable 5.2"></a><br><a href="comparisons/astra-blender-motion-vs-fable.md">Blender Motion Test vs Fable 5.2</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rubiks-cube-shatter"><img src="assets/thumbs/astra-rubiks-cube-shatter.jpg" width="200" alt="Rubik's Cube Shatter"></a><br><a href="comparisons/astra-rubiks-cube-shatter.md">Rubik's Cube Shatter</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 </tr>
 </table>
 
