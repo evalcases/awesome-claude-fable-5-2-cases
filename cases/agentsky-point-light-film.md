@@ -14,9 +14,9 @@ A point-light 3D short film about AgentSky, built with Blender and code and shar
 
 ## Output
 
-[![AgentSky Point-Light 3D Film](https://files.evalcases.com/cases/agentsky-point-light-film/cover-1114473d6e06.jpg)](https://www.evalcases.com/cases/agentsky-point-light-film)
+[![AgentSky Point-Light 3D Film — watch on VibeBench](https://files.evalcases.com/cases/agentsky-point-light-film/x-image-c4803c27c11c.jpg)](https://www.evalcases.com/cases/agentsky-point-light-film)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/agentsky-point-light-film)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/agentsky-point-light-film)
 
 **Note:** Via @quxiaoyin on X.
 

@@ -13,9 +13,9 @@ An appearance prototype for a robot meant to be built at home in an apartment.
 
 ## Output
 
-[![Apartment-Buildable Robot Design Prototype](https://files.evalcases.com/cases/apartment-buildable-robot-prototype/cover-6649464b5a11.jpg)](https://www.evalcases.com/cases/apartment-buildable-robot-prototype)
+[![Apartment-Buildable Robot Design Prototype — watch on VibeBench](https://files.evalcases.com/cases/apartment-buildable-robot-prototype/x-image-79f22e479e74.jpg)](https://www.evalcases.com/cases/apartment-buildable-robot-prototype)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/apartment-buildable-robot-prototype)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/apartment-buildable-robot-prototype)
 
 **Note:** Via @mattshumer_ on X.
 
