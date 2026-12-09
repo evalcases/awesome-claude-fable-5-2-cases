@@ -13,9 +13,9 @@ What the Water Keeps, a boat ride through eight dreamlike scenes built in HTML.
 
 ## Output
 
-[![What the Water Keeps](https://files.evalcases.com/cases/what-the-water-keeps/cover-b158ec6acd2a.jpg)](https://www.evalcases.com/cases/what-the-water-keeps)
+[![What the Water Keeps — watch on EvalCases](https://files.evalcases.com/cases/what-the-water-keeps/x-image-6746fd0d7278.jpg)](https://www.evalcases.com/cases/what-the-water-keeps)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/what-the-water-keeps)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/what-the-water-keeps)
 
 **Note:** Via @kevin_t_ngo on X.
 

@@ -14,9 +14,9 @@ Worm Rider, a Three.js desert scene with code-generated sandworms, convoys and t
 
 ## Output
 
-[![Worm Rider](https://files.evalcases.com/cases/worm-rider/cover-d41037a0029b.jpg)](https://www.evalcases.com/cases/worm-rider)
+[![Worm Rider — watch on EvalCases](https://files.evalcases.com/cases/worm-rider/x-image-d86a7f65bdea.jpg)](https://www.evalcases.com/cases/worm-rider)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/worm-rider)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/worm-rider)
 
 **Note:** Via @AmirMushich on X.
 

@@ -14,9 +14,9 @@ A WebGL simulation of a bullet passing through a water-filled balloon.
 
 ## Output
 
-[![WebGL Bullet Through a Water Balloon](https://files.evalcases.com/cases/webgl-bullet-through-water-balloon/cover-4e95e6db37b5.jpg)](https://www.evalcases.com/cases/webgl-bullet-through-water-balloon)
+[![WebGL Bullet Through a Water Balloon — watch on EvalCases](https://files.evalcases.com/cases/webgl-bullet-through-water-balloon/x-image-7305e030022c.jpg)](https://www.evalcases.com/cases/webgl-bullet-through-water-balloon)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/webgl-bullet-through-water-balloon)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/webgl-bullet-through-water-balloon)
 
 **Note:** Via @MatthewBerman on X.
 

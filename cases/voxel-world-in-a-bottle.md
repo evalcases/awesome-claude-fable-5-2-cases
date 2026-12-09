@@ -14,9 +14,9 @@ A small voxel world sealed inside a glass bottle.
 
 ## Output
 
-[![Voxel World in a Bottle](https://files.evalcases.com/cases/voxel-world-in-a-bottle/cover-442c79c87300.jpg)](https://www.evalcases.com/cases/voxel-world-in-a-bottle)
+[![Voxel World in a Bottle — watch on EvalCases](https://files.evalcases.com/cases/voxel-world-in-a-bottle/x-image-1d78662fd798.jpg)](https://www.evalcases.com/cases/voxel-world-in-a-bottle)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/voxel-world-in-a-bottle)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/voxel-world-in-a-bottle)
 
 **Note:** Via @vib3coded on X.
 
