@@ -13,9 +13,9 @@ A browser first-person shooter with an armory screen and a desert town map.
 
 ## Output
 
-[![Browser FPS with Armory and Desert Town](https://files.evalcases.com/cases/browser-fps-desert-town/cover-664efd2d48ca.jpg)](https://www.evalcases.com/cases/browser-fps-desert-town)
+[![Browser FPS with Armory and Desert Town — watch on VibeBench](https://files.evalcases.com/cases/browser-fps-desert-town/x-image-bb9e4b9886b4.jpg)](https://www.evalcases.com/cases/browser-fps-desert-town)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/browser-fps-desert-town)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/browser-fps-desert-town)
 
 **Note:** Via @alightinastorm on X.
 

@@ -13,9 +13,9 @@ Claudia Gallery, a coded animated gallery piece.
 
 ## Output
 
-[![Claudia Gallery](../assets/claudia-gallery.jpg)](https://www.evalcases.com/cases/claudia-gallery)
+[![Claudia Gallery — watch on VibeBench](../assets/claudia-gallery.jpg)](https://www.evalcases.com/cases/claudia-gallery)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/claudia-gallery)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/claudia-gallery)
 
 **Note:** Via @anabology on X.
 

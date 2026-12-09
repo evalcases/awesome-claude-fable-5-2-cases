@@ -13,9 +13,9 @@ Kestrel, a video timeline editor that runs locally on Windows.
 
 ## Output
 
-[![Kestrel: Local Timeline Editor for Windows](https://files.evalcases.com/cases/kestrel-windows-timeline-editor/cover-116568d44a72.jpg)](https://www.evalcases.com/cases/kestrel-windows-timeline-editor)
+[![Kestrel: Local Timeline Editor for Windows — watch on VibeBench](https://files.evalcases.com/cases/kestrel-windows-timeline-editor/x-image-29a0c6dc6271.jpg)](https://www.evalcases.com/cases/kestrel-windows-timeline-editor)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/kestrel-windows-timeline-editor)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/kestrel-windows-timeline-editor)
 
 **Note:** Via @MatthewBerman on X.
 

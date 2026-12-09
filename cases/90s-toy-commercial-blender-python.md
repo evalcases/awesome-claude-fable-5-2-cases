@@ -14,9 +14,9 @@ A 1990s-style toy commercial produced with Python scripts driving Blender.
 
 ## Output
 
-[![1990s-Style Toy Commercial in Blender](https://files.evalcases.com/cases/90s-toy-commercial-blender-python/cover-9dfbef058bd6.jpg)](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
+[![1990s-Style Toy Commercial in Blender — watch on VibeBench](https://files.evalcases.com/cases/90s-toy-commercial-blender-python/x-image-4318a74b5091.jpg)](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
 
 **Note:** Via @kevin_t_ngo on X.
 

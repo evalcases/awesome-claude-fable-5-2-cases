@@ -14,9 +14,9 @@ Blackout, a 79-second 2D animation rendered with Three.js.
 
 ## Output
 
-[![Blackout: 79-Second 2D Animation in Three.js](https://files.evalcases.com/cases/blackout-2d-threejs-animation/cover-f43f50cda34f.jpg)](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
+[![Blackout: 79-Second 2D Animation in Three.js — watch on VibeBench](https://files.evalcases.com/cases/blackout-2d-threejs-animation/x-image-642f6f2796f4.jpg)](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blackout-2d-threejs-animation)
 
 **Note:** Via @anstapnever on X.
 

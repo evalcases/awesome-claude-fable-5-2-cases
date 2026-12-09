@@ -13,9 +13,9 @@ A 3D short of an acrobat stack performing on a biplane above the clouds, narrate
 
 ## Output
 
-[![Acrobats on a Biplane Above the Clouds](https://files.evalcases.com/cases/biplane-acrobat-3d-short/cover-c0be79332783.jpg)](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
+[![Acrobats on a Biplane Above the Clouds — watch on VibeBench](https://files.evalcases.com/cases/biplane-acrobat-3d-short/x-image-4582da4659fa.jpg)](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
 
 **Note:** Via @jev_chat on X.
 

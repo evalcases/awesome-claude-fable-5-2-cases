@@ -13,9 +13,7 @@ Twenty logo explorations for a fictional group called Interchange.
 
 ## Output
 
-[![20 Logos for the Fictional Group Interchange](https://files.evalcases.com/cases/interchange-logo-exploration/cover-beb78f9be795.jpg)](https://www.evalcases.com/cases/interchange-logo-exploration)
-
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interchange-logo-exploration)
+[![20 Logos for the Fictional Group Interchange](https://files.evalcases.com/cases/interchange-logo-exploration/x-image-f3a4019c2cf3.jpg)](https://www.evalcases.com/cases/interchange-logo-exploration)
 
 **Note:** Via @felixrieseberg on X.
 

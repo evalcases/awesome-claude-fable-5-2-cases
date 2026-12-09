@@ -13,9 +13,9 @@ A coded walk along the Istanbul waterfront, generated at Max effort.
 
 ## Output
 
-[![Istanbul Waterfront Stroll](https://files.evalcases.com/cases/istanbul-waterfront-stroll/cover-f3b9018c9ec8.jpg)](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
+[![Istanbul Waterfront Stroll — watch on VibeBench](https://files.evalcases.com/cases/istanbul-waterfront-stroll/x-image-32e57e6de645.jpg)](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
 
 **Note:** Via @petergostev on X.
 

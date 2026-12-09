@@ -13,9 +13,9 @@ Roughly 50 seconds of coded motion graphics explaining how large language models
 
 ## Output
 
-[![Explaining LLMs in 50 Seconds of Motion Graphics](../assets/llm-explainer-motion-graphics.jpg)](https://www.evalcases.com/cases/llm-explainer-motion-graphics)
+[![Explaining LLMs in 50 Seconds of Motion Graphics — watch on VibeBench](../assets/llm-explainer-motion-graphics.jpg)](https://www.evalcases.com/cases/llm-explainer-motion-graphics)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/llm-explainer-motion-graphics)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/llm-explainer-motion-graphics)
 
 **Note:** Via @MatthewBerman on X.
 

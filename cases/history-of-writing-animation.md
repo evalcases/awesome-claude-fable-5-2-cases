@@ -13,9 +13,9 @@ A 96-second coded animation that walks through the history of writing.
 
 ## Output
 
-[![The History of Writing Animation](../assets/history-of-writing-animation.jpg)](https://www.evalcases.com/cases/history-of-writing-animation)
+[![The History of Writing Animation — watch on VibeBench](../assets/history-of-writing-animation.jpg)](https://www.evalcases.com/cases/history-of-writing-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/history-of-writing-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/history-of-writing-animation)
 
 **Note:** Via @rileybrown on X.
 

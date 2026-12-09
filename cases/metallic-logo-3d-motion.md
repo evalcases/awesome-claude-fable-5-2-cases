@@ -13,9 +13,9 @@ A metallic logo turned into a 3D motion graphics sequence.
 
 ## Output
 
-[![Metallic Logo 3D Motion Graphics](https://files.evalcases.com/cases/metallic-logo-3d-motion/cover-7bf2e518bd92.jpg)](https://www.evalcases.com/cases/metallic-logo-3d-motion)
+[![Metallic Logo 3D Motion Graphics — watch on VibeBench](https://files.evalcases.com/cases/metallic-logo-3d-motion/x-image-30e7d50558e3.jpg)](https://www.evalcases.com/cases/metallic-logo-3d-motion)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/metallic-logo-3d-motion)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/metallic-logo-3d-motion)
 
 **Note:** Via @hello_amani on X.
 

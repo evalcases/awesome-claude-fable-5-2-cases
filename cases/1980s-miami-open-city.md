@@ -13,9 +13,9 @@ An open-world city with a mission system styled after 1980s Miami.
 
 ## Output
 
-[![1980s Miami Open City with Missions](https://files.evalcases.com/cases/1980s-miami-open-city/cover-86174d0662e5.jpg)](https://www.evalcases.com/cases/1980s-miami-open-city)
+[![1980s Miami Open City with Missions — watch on VibeBench](https://files.evalcases.com/cases/1980s-miami-open-city/x-image-6f0e803a79c6.jpg)](https://www.evalcases.com/cases/1980s-miami-open-city)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/1980s-miami-open-city)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/1980s-miami-open-city)
 
 **Note:** Via @ericmaskfr on X.
 

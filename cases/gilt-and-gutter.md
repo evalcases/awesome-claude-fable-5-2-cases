@@ -13,9 +13,9 @@ Gilt & Gutter, a one-on-one shooter where ammo colors drive the core mechanic.
 
 ## Output
 
-[![Gilt & Gutter Ammo-Color Duel](https://files.evalcases.com/cases/gilt-and-gutter/cover-b13a31c2feec.jpg)](https://www.evalcases.com/cases/gilt-and-gutter)
+[![Gilt & Gutter Ammo-Color Duel — watch on VibeBench](https://files.evalcases.com/cases/gilt-and-gutter/x-image-c5519b09436d.jpg)](https://www.evalcases.com/cases/gilt-and-gutter)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/gilt-and-gutter)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gilt-and-gutter)
 
 **Note:** Via @kevin_t_ngo on X.
 

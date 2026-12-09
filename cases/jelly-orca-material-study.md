@@ -13,9 +13,9 @@ A 3D material study of a translucent jelly orca.
 
 ## Output
 
-[![Jelly Orca Material Study](https://files.evalcases.com/cases/jelly-orca-material-study/cover-2eb65223710f.jpg)](https://www.evalcases.com/cases/jelly-orca-material-study)
+[![Jelly Orca Material Study — watch on VibeBench](https://files.evalcases.com/cases/jelly-orca-material-study/x-image-eddbd6047bd4.jpg)](https://www.evalcases.com/cases/jelly-orca-material-study)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/jelly-orca-material-study)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/jelly-orca-material-study)
 
 **Note:** Via @vib3coded on X.
 

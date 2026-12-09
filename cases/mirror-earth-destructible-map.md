@@ -13,9 +13,9 @@ Mirror Earth, a browser game that turns real-world geography into a destructible
 
 ## Output
 
-[![Mirror Earth: The Real Earth as a Destructible Map](../assets/mirror-earth-destructible-map.jpg)](https://www.evalcases.com/cases/mirror-earth-destructible-map)
+[![Mirror Earth: The Real Earth as a Destructible Map — watch on VibeBench](../assets/mirror-earth-destructible-map.jpg)](https://www.evalcases.com/cases/mirror-earth-destructible-map)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/mirror-earth-destructible-map)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mirror-earth-destructible-map)
 
 **Note:** Via @mattshumer_ on X.
 

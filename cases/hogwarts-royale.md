@@ -13,9 +13,9 @@ Hogwarts Royale, a battle royale game set in a Hogwarts-style castle.
 
 ## Output
 
-[![Hogwarts Royale](https://files.evalcases.com/cases/hogwarts-royale/cover-08b7b9e14e3b.jpg)](https://www.evalcases.com/cases/hogwarts-royale)
+[![Hogwarts Royale — watch on VibeBench](https://files.evalcases.com/cases/hogwarts-royale/x-image-9ad74d3432a5.jpg)](https://www.evalcases.com/cases/hogwarts-royale)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/hogwarts-royale)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hogwarts-royale)
 
 **Note:** Via @mattshumer_ on X.
 

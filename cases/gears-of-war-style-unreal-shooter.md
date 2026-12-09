@@ -14,9 +14,9 @@ A third-person cover shooter prototype in Unreal Engine in the style of Gears of
 
 ## Output
 
-[![Gears of War-Style Shooter in Unreal Engine](https://files.evalcases.com/cases/gears-of-war-style-unreal-shooter/cover-b2483116ad4a.jpg)](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
+[![Gears of War-Style Shooter in Unreal Engine — watch on VibeBench](https://files.evalcases.com/cases/gears-of-war-style-unreal-shooter/x-image-f3b02b3dd255.jpg)](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gears-of-war-style-unreal-shooter)
 
 **Note:** Via @MatthewBerman on X.
 
