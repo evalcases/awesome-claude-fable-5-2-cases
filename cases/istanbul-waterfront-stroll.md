@@ -1,6 +1,6 @@
 # Istanbul Waterfront Stroll
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/istanbul-waterfront-stroll
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/istanbul-waterfront-stroll
 
 A coded walk along the Istanbul waterfront, generated at Max effort.
 
@@ -13,13 +13,13 @@ A coded walk along the Istanbul waterfront, generated at Max effort.
 
 ## Output
 
-[![Istanbul Waterfront Stroll — watch on VibeBench](https://files.evalcases.com/cases/istanbul-waterfront-stroll/x-image-32e57e6de645.jpg)](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
+[![Istanbul Waterfront Stroll — watch on EvalCases](https://files.evalcases.com/cases/istanbul-waterfront-stroll/x-image-32e57e6de645.jpg)](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
 
 **Note:** Via @petergostev on X.
 
 ---
-[Original post](https://x.com/petergostev/status/2119877733488394520) by @petergostev · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
+[Original post](https://x.com/petergostev/status/2119877733488394520) by @petergostev · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/istanbul-waterfront-stroll)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

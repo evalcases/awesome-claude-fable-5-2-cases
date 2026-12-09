@@ -1,6 +1,6 @@
 # Gilt & Gutter Ammo-Color Duel
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gilt-and-gutter
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gilt-and-gutter
 
 Gilt & Gutter, a one-on-one shooter where ammo colors drive the core mechanic.
 
@@ -13,13 +13,13 @@ Gilt & Gutter, a one-on-one shooter where ammo colors drive the core mechanic.
 
 ## Output
 
-[![Gilt & Gutter Ammo-Color Duel — watch on VibeBench](https://files.evalcases.com/cases/gilt-and-gutter/x-image-c5519b09436d.jpg)](https://www.evalcases.com/cases/gilt-and-gutter)
+[![Gilt & Gutter Ammo-Color Duel — watch on EvalCases](https://files.evalcases.com/cases/gilt-and-gutter/x-image-c5519b09436d.jpg)](https://www.evalcases.com/cases/gilt-and-gutter)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gilt-and-gutter)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gilt-and-gutter)
 
 **Note:** Via @kevin_t_ngo on X.
 
 ---
-[Original post](https://x.com/kevin_t_ngo/status/2119900487688622171) by @kevin_t_ngo · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/gilt-and-gutter)
+[Original post](https://x.com/kevin_t_ngo/status/2119900487688622171) by @kevin_t_ngo · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/gilt-and-gutter)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

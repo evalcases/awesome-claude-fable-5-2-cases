@@ -1,14 +1,14 @@
-<a href="https://www.evalcases.com/models/claude-fable-5-2"><img src="assets/banner.png" width="100%" alt="Claude Fable 5.2 examples &amp; prompts on VibeBench"></a>
+<a href="https://www.evalcases.com/models/claude-fable-5-2"><img src="assets/banner.png" width="100%" alt="Claude Fable 5.2 examples &amp; prompts on EvalCases"></a>
 
 # Awesome Claude Fable 5.2 cases: examples & prompts
 
-The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Claude Fable 5.2 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Anthropic  
 **Released:** 2026-11-09  
-**On VibeBench:** https://www.evalcases.com/models/claude-fable-5-2
+**On EvalCases:** https://www.evalcases.com/models/claude-fable-5-2
 
-## Cases (83)
+## Cases (65)
 
 <table>
 <tr>
@@ -109,36 +109,10 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [VibeBench
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/llm-explainer-motion-graphics"><img src="assets/thumbs/llm-explainer-motion-graphics.jpg" width="200" alt="Explaining LLMs in 50 Seconds of Motion Graphics"></a><br><a href="cases/llm-explainer-motion-graphics.md">Explaining LLMs in 50 Seconds of Motion Graphics</a> · 👍 100</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fall-guys-style-obstacle-course"><img src="assets/thumbs/fall-guys-style-obstacle-course.jpg" width="200" alt="Fall Guys-Style Obstacle Course"></a><br><a href="cases/fall-guys-style-obstacle-course.md">Fall Guys-Style Obstacle Course</a> · 👍 99</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/feed-the-backrooms"><img src="assets/thumbs/feed-the-backrooms.jpg" width="200" alt="Feed the Backrooms"></a><br><a href="cases/feed-the-backrooms.md">Feed the Backrooms</a> · 👍 96</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fushimi-inari-travel-promo"><img src="assets/thumbs/fushimi-inari-travel-promo.jpg" width="200" alt="Fushimi Inari Coded Travel Promo"></a><br><a href="cases/fushimi-inari-travel-promo.md">Fushimi Inari Coded Travel Promo</a> · 👍 87</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/quadrille-browser-spreadsheet"><img src="assets/thumbs/quadrille-browser-spreadsheet.jpg" width="200" alt="Quadrille: Excel-Style Spreadsheet in the Browser"></a><br><a href="cases/quadrille-browser-spreadsheet.md">Quadrille: Excel-Style Spreadsheet in the Browser</a> · 👍 81</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise"><img src="assets/thumbs/photoreal-threejs-ocean-sunset-to-sunrise.jpg" width="200" alt="Photo-Real Three.js Ocean, Sunset to Sunrise"></a><br><a href="cases/photoreal-threejs-ocean-sunset-to-sunrise.md">Photo-Real Three.js Ocean, Sunset to Sunrise</a> · 👍 81</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interchange-logo-exploration"><img src="assets/thumbs/interchange-logo-exploration.jpg" width="200" alt="20 Logos for the Fictional Group Interchange"></a><br><a href="cases/interchange-logo-exploration.md">20 Logos for the Fictional Group Interchange</a> · 👍 77</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vancouver-birds-eye-view"><img src="assets/thumbs/vancouver-birds-eye-view.jpg" width="200" alt="Bird's-Eye View of Vancouver"></a><br><a href="cases/vancouver-birds-eye-view.md">Bird's-Eye View of Vancouver</a> · 👍 72</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/photon-online-image-editor"><img src="assets/thumbs/photon-online-image-editor.jpg" width="200" alt="Photon: Photoshop-Style Image Editor"></a><br><a href="cases/photon-online-image-editor.md">Photon: Photoshop-Style Image Editor</a> · 👍 64</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/webgl-bullet-through-water-balloon"><img src="assets/thumbs/webgl-bullet-through-water-balloon.jpg" width="200" alt="WebGL Bullet Through a Water Balloon"></a><br><a href="cases/webgl-bullet-through-water-balloon.md">WebGL Bullet Through a Water Balloon</a> · 👍 64</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/talkable-3d-european-village"><img src="assets/thumbs/talkable-3d-european-village.jpg" width="200" alt="3D European Village with Talkable Residents"></a><br><a href="cases/talkable-3d-european-village.md">3D European Village with Talkable Residents</a> · 👍 61</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kestrel-windows-timeline-editor"><img src="assets/thumbs/kestrel-windows-timeline-editor.jpg" width="200" alt="Kestrel: Local Timeline Editor for Windows"></a><br><a href="cases/kestrel-windows-timeline-editor.md">Kestrel: Local Timeline Editor for Windows</a> · 👍 56</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vowlorn-dark-rpg"><img src="assets/thumbs/vowlorn-dark-rpg.jpg" width="200" alt="VOWLORN: A Dark RPG Made in Code"></a><br><a href="cases/vowlorn-dark-rpg.md">VOWLORN: A Dark RPG Made in Code</a> · 👍 48</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/agentsky-point-light-film"><img src="assets/thumbs/agentsky-point-light-film.jpg" width="200" alt="AgentSky Point-Light 3D Film"></a><br><a href="cases/agentsky-point-light-film.md">AgentSky Point-Light 3D Film</a> · 👍 45</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/first-century-jerusalem-in-blender"><img src="assets/thumbs/first-century-jerusalem-in-blender.jpg" width="200" alt="First-Century Jerusalem in Blender"></a><br><a href="cases/first-century-jerusalem-in-blender.md">First-Century Jerusalem in Blender</a> · 👍 42</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/battle-of-new-york-3d-map"><img src="assets/thumbs/battle-of-new-york-3d-map.jpg" width="200" alt="Battle of New York on a 3D Map"></a><br><a href="cases/battle-of-new-york-3d-map.md">Battle of New York on a 3D Map</a> · 👍 26</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-speed-lights-bell"><img src="assets/thumbs/pelican-bicycle-speed-lights-bell.jpg" width="200" alt="Bicycling Pelican with Speed, Lights and Bell"></a><br><a href="cases/pelican-bicycle-speed-lights-bell.md">Bicycling Pelican with Speed, Lights and Bell</a> · 👍 24</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bugatti-tourbillon-blender-film"><img src="assets/thumbs/bugatti-tourbillon-blender-film.jpg" width="200" alt="Bugatti Tourbillon Blender Car Film"></a><br><a href="cases/bugatti-tourbillon-blender-film.md">Bugatti Tourbillon Blender Car Film</a> · 👍 15</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sabertooth-hunting-bison-animation"><img src="assets/thumbs/sabertooth-hunting-bison-animation.jpg" width="200" alt="Saber-Toothed Tiger Hunting Bison"></a><br><a href="cases/sabertooth-hunting-bison-animation.md">Saber-Toothed Tiger Hunting Bison</a> · 👍 14</td>
 </tr>
 </table>
 
-## Comparisons (45)
+## Comparisons (33)
 
 Claude Fable 5.2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -193,30 +167,12 @@ Claude Fable 5.2 side by side with other models. Each comparison also appears in
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fable-5-2-vs-opus-5-5-battleship"><img src="assets/thumbs/fable-5-2-vs-opus-5-5-battleship.jpg" width="200" alt="Battleship: Claude Fable 5.2 vs Claude Opus 5.5"></a><br><a href="comparisons/fable-5-2-vs-opus-5-5-battleship.md">Battleship: Claude Fable 5.2 vs Claude Opus 5.5</a> · 👍 51</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Mushroom Mailman Pip"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman.md">Fable 5.2 vs MiniMax M4: Mushroom Mailman Pip</a> · 👍 55</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/single-cylinder-engine-comparison"><img src="assets/thumbs/single-cylinder-engine-comparison.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/single-cylinder-engine-comparison.md">Single-Cylinder Engine Cross-Section</a> · 👍 91</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2129682301345034675"><img src="assets/thumbs/gapscan-cmp-2129682301345034675.jpg" width="200" alt="MiniMax M4 vs Fable 5.2 vs GPT-6.2 Sol: MiniMax M4 vs Grok 4.7 vs GPT-6.2 Sol vs Fable 5.2"></a><br><a href="comparisons/gapscan-cmp-2129682301345034675.md">MiniMax M4 vs Fable 5.2 vs GPT-6.2 Sol: MiniMax M4 vs Grok 4.7 vs GPT-6.2 Sol vs Fable 5.2</a> · 👍 52</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-gta-game-attempt"><img src="assets/thumbs/astra-gta-game-attempt.jpg" width="200" alt="GTA Game Attempt"></a><br><a href="comparisons/astra-gta-game-attempt.md">GTA Game Attempt</a> · 👍 81</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desert-horse-gallop-comparison"><img src="assets/thumbs/desert-horse-gallop-comparison.jpg" width="200" alt="Desert Horse Gallop Comparison"></a><br><a href="comparisons/desert-horse-gallop-comparison.md">Desert Horse Gallop Comparison</a> · 👍 77</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-single-cylinder-engine"><img src="assets/thumbs/astra-single-cylinder-engine.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/astra-single-cylinder-engine.md">Single-Cylinder Engine Cross-Section</a> · 👍 74</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neural-walker-evolution-comparison"><img src="assets/thumbs/neural-walker-evolution-comparison.jpg" width="200" alt="Neural Network Walkers Learning to Walk"></a><br><a href="comparisons/neural-walker-evolution-comparison.md">Neural Network Walkers Learning to Walk</a> · 👍 68</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-blender-motion-vs-fable"><img src="assets/thumbs/astra-blender-motion-vs-fable.jpg" width="200" alt="Blender Motion Test vs Fable 5.2"></a><br><a href="comparisons/astra-blender-motion-vs-fable.md">Blender Motion Test vs Fable 5.2</a> · 👍 58</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rubiks-cube-shatter"><img src="assets/thumbs/astra-rubiks-cube-shatter.jpg" width="200" alt="Rubik's Cube Shatter"></a><br><a href="comparisons/astra-rubiks-cube-shatter.md">Rubik's Cube Shatter</a> · 👍 56</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

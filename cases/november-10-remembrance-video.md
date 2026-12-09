@@ -1,6 +1,6 @@
 # 10 November Remembrance Video
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/november-10-remembrance-video
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/november-10-remembrance-video
 
 A coded remembrance video for 10 November made with Fable 5.2.
 
@@ -15,11 +15,11 @@ A coded remembrance video for 10 November made with Fable 5.2.
 
 [![10 November Remembrance Video](https://files.evalcases.com/cases/november-10-remembrance-video/cover-3446125c1fdb.jpg)](https://www.evalcases.com/cases/november-10-remembrance-video)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/november-10-remembrance-video)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/november-10-remembrance-video)
 
 **Note:** Via @DeryaTR_ on X.
 
 ---
-[Original post](https://x.com/DeryaTR_/status/2120083276916224014) by @DeryaTR_ · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/november-10-remembrance-video)
+[Original post](https://x.com/DeryaTR_/status/2120083276916224014) by @DeryaTR_ · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/november-10-remembrance-video)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

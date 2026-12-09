@@ -1,6 +1,6 @@
 # Website Redesign Brief: Fable vs Opus
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/website-redesign-fable-vs-opus
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/website-redesign-fable-vs-opus
 
 Fable and Opus given the same website redesign brief, with both results compared.
 
@@ -15,11 +15,11 @@ Fable and Opus given the same website redesign brief, with both results compared
 
 [![Website Redesign Brief: Fable vs Opus](../assets/website-redesign-fable-vs-opus.jpg)](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
 
 **Note:** Via @petergyang on X.
 
 ---
-[Original post](https://x.com/petergyang/status/2119870223562191289) by @petergyang · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
+[Original post](https://x.com/petergyang/status/2119870223562191289) by @petergyang · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/website-redesign-fable-vs-opus)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Music Arrangement Workstation Callable by Claude
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/claude-callable-music-workstation
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/claude-callable-music-workstation
 
 A music arrangement workstation whose tracks and instruments Claude can drive through tool calls.
 
@@ -13,13 +13,13 @@ A music arrangement workstation whose tracks and instruments Claude can drive th
 
 ## Output
 
-[![Music Arrangement Workstation Callable by Claude — watch on VibeBench](https://files.evalcases.com/cases/claude-callable-music-workstation/x-image-908cfc2e3269.jpg)](https://www.evalcases.com/cases/claude-callable-music-workstation)
+[![Music Arrangement Workstation Callable by Claude — watch on EvalCases](https://files.evalcases.com/cases/claude-callable-music-workstation/x-image-908cfc2e3269.jpg)](https://www.evalcases.com/cases/claude-callable-music-workstation)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/claude-callable-music-workstation)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/claude-callable-music-workstation)
 
 **Note:** Via @The_Alex on X.
 
 ---
-[Original post](https://x.com/The_Alex/status/2119917226769985785) by @The_Alex · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/claude-callable-music-workstation)
+[Original post](https://x.com/The_Alex/status/2119917226769985785) by @The_Alex · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/claude-callable-music-workstation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

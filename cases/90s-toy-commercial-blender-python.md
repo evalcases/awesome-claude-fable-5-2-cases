@@ -1,6 +1,6 @@
 # 1990s-Style Toy Commercial in Blender
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/90s-toy-commercial-blender-python
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/90s-toy-commercial-blender-python
 
 A 1990s-style toy commercial produced with Python scripts driving Blender.
 
@@ -14,13 +14,13 @@ A 1990s-style toy commercial produced with Python scripts driving Blender.
 
 ## Output
 
-[![1990s-Style Toy Commercial in Blender — watch on VibeBench](https://files.evalcases.com/cases/90s-toy-commercial-blender-python/x-image-4318a74b5091.jpg)](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
+[![1990s-Style Toy Commercial in Blender — watch on EvalCases](https://files.evalcases.com/cases/90s-toy-commercial-blender-python/x-image-4318a74b5091.jpg)](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
 
 **Note:** Via @kevin_t_ngo on X.
 
 ---
-[Original post](https://x.com/kevin_t_ngo/status/2119972124211454139) by @kevin_t_ngo · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
+[Original post](https://x.com/kevin_t_ngo/status/2119972124211454139) by @kevin_t_ngo · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/90s-toy-commercial-blender-python)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

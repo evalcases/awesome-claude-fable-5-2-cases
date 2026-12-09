@@ -1,6 +1,6 @@
 # Saltline First-Person Shooter
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/saltline-fps
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/saltline-fps
 
 Saltline, a browser first-person shooter.
 
@@ -15,11 +15,11 @@ Saltline, a browser first-person shooter.
 
 [![Saltline First-Person Shooter](https://files.evalcases.com/cases/saltline-fps/cover-ea049936309c.jpg)](https://www.evalcases.com/cases/saltline-fps)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/saltline-fps)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/saltline-fps)
 
 **Note:** Via @felixrieseberg on X.
 
 ---
-[Original post](https://x.com/felixrieseberg/status/2119925633564463609) by @felixrieseberg · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/saltline-fps)
+[Original post](https://x.com/felixrieseberg/status/2119925633564463609) by @felixrieseberg · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/saltline-fps)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

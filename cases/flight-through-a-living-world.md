@@ -1,6 +1,6 @@
 # Flight Through a Living World
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/flight-through-a-living-world
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/flight-through-a-living-world
 
 A coded flight through a living, animated world.
 
@@ -13,13 +13,13 @@ A coded flight through a living, animated world.
 
 ## Output
 
-[![Flight Through a Living World — watch on VibeBench](https://files.evalcases.com/cases/flight-through-a-living-world/x-image-a2b82ad10a3e.jpg)](https://www.evalcases.com/cases/flight-through-a-living-world)
+[![Flight Through a Living World — watch on EvalCases](https://files.evalcases.com/cases/flight-through-a-living-world/x-image-a2b82ad10a3e.jpg)](https://www.evalcases.com/cases/flight-through-a-living-world)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/flight-through-a-living-world)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/flight-through-a-living-world)
 
 **Note:** Via @LexnLin on X.
 
 ---
-[Original post](https://x.com/LexnLin/status/2119880654858977333) by @LexnLin · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/flight-through-a-living-world)
+[Original post](https://x.com/LexnLin/status/2119880654858977333) by @LexnLin · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/flight-through-a-living-world)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

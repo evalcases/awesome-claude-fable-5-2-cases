@@ -1,6 +1,6 @@
 # Acrobats on a Biplane Above the Clouds
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/biplane-acrobat-3d-short
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/biplane-acrobat-3d-short
 
 A 3D short of an acrobat stack performing on a biplane above the clouds, narrated in Chinese.
 
@@ -13,13 +13,13 @@ A 3D short of an acrobat stack performing on a biplane above the clouds, narrate
 
 ## Output
 
-[![Acrobats on a Biplane Above the Clouds — watch on VibeBench](https://files.evalcases.com/cases/biplane-acrobat-3d-short/x-image-4582da4659fa.jpg)](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
+[![Acrobats on a Biplane Above the Clouds — watch on EvalCases](https://files.evalcases.com/cases/biplane-acrobat-3d-short/x-image-4582da4659fa.jpg)](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
 
 **Note:** Via @jev_chat on X.
 
 ---
-[Original post](https://x.com/jev_chat/status/2120015641151426838) by @jev_chat · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
+[Original post](https://x.com/jev_chat/status/2120015641151426838) by @jev_chat · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/biplane-acrobat-3d-short)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

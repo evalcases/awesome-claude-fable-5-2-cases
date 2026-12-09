@@ -1,6 +1,6 @@
 # Da Vinci's Manuscripts as Interactive Inventions
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/da-vinci-interactive-inventions
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/da-vinci-interactive-inventions
 
 A PDF of Leonardo da Vinci's manuscripts turned into interactive invention models.
 
@@ -13,13 +13,13 @@ A PDF of Leonardo da Vinci's manuscripts turned into interactive invention model
 
 ## Output
 
-[![Da Vinci's Manuscripts as Interactive Inventions — watch on VibeBench](https://files.evalcases.com/cases/da-vinci-interactive-inventions/x-image-b3f5f69fd299.jpg)](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
+[![Da Vinci's Manuscripts as Interactive Inventions — watch on EvalCases](https://files.evalcases.com/cases/da-vinci-interactive-inventions/x-image-b3f5f69fd299.jpg)](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
 
 **Note:** Via @alexalbert__ on X.
 
 ---
-[Original post](https://x.com/alexalbert__/status/2119916954337349737) by @alexalbert__ · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
+[Original post](https://x.com/alexalbert__/status/2119916954337349737) by @alexalbert__ · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/da-vinci-interactive-inventions)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

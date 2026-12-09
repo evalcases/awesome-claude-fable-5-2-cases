@@ -1,6 +1,6 @@
 # What the Water Keeps
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/what-the-water-keeps
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/what-the-water-keeps
 
 What the Water Keeps, a boat ride through eight dreamlike scenes built in HTML.
 
@@ -15,11 +15,11 @@ What the Water Keeps, a boat ride through eight dreamlike scenes built in HTML.
 
 [![What the Water Keeps](https://files.evalcases.com/cases/what-the-water-keeps/cover-b158ec6acd2a.jpg)](https://www.evalcases.com/cases/what-the-water-keeps)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/what-the-water-keeps)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/what-the-water-keeps)
 
 **Note:** Via @kevin_t_ngo on X.
 
 ---
-[Original post](https://x.com/kevin_t_ngo/status/2119868968307695818) by @kevin_t_ngo · added to VibeBench on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/what-the-water-keeps)
+[Original post](https://x.com/kevin_t_ngo/status/2119868968307695818) by @kevin_t_ngo · added to EvalCases on 2026-11-10 · [View on evalcases.com](https://www.evalcases.com/cases/what-the-water-keeps)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._

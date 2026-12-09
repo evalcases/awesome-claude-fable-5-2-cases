@@ -1,6 +1,6 @@
 # One Square Kilometer of Indiranagar
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/indiranagar-square-kilometer
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/indiranagar-square-kilometer
 
 A 3D model of one square kilometer of Indiranagar in Bengaluru, India.
 
@@ -13,13 +13,13 @@ A 3D model of one square kilometer of Indiranagar in Bengaluru, India.
 
 ## Output
 
-[![One Square Kilometer of Indiranagar — watch on VibeBench](https://files.evalcases.com/cases/indiranagar-square-kilometer/x-image-b0ab57a8bf4d.jpg)](https://www.evalcases.com/cases/indiranagar-square-kilometer)
+[![One Square Kilometer of Indiranagar — watch on EvalCases](https://files.evalcases.com/cases/indiranagar-square-kilometer/x-image-b0ab57a8bf4d.jpg)](https://www.evalcases.com/cases/indiranagar-square-kilometer)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/indiranagar-square-kilometer)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/indiranagar-square-kilometer)
 
 **Note:** Via @anshu4321 on X.
 
 ---
-[Original post](https://x.com/anshu4321/status/2119938067758772403) by @anshu4321 · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/indiranagar-square-kilometer)
+[Original post](https://x.com/anshu4321/status/2119938067758772403) by @anshu4321 · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/indiranagar-square-kilometer)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-claude-fable-5-2-cases/issues/new)._
