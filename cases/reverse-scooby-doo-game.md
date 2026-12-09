@@ -13,9 +13,9 @@ A reversed Scooby-Doo game where the player is the monster scaring away the inve
 
 ## Output
 
-[![Reverse Scooby-Doo: Scare Off the Kids](https://files.evalcases.com/cases/reverse-scooby-doo-game/cover-2aa0052b0b92.jpg)](https://www.evalcases.com/cases/reverse-scooby-doo-game)
+[![Reverse Scooby-Doo: Scare Off the Kids — watch on VibeBench](https://files.evalcases.com/cases/reverse-scooby-doo-game/x-image-e3614224df17.jpg)](https://www.evalcases.com/cases/reverse-scooby-doo-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/reverse-scooby-doo-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/reverse-scooby-doo-game)
 
 **Note:** Via @emollick on X.
 

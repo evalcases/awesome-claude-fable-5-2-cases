@@ -14,9 +14,9 @@ A 90-second Blender film of a steam locomotive transforming, posted with the ful
 
 ## Output
 
-[![Steam Locomotive Transformation Film](https://files.evalcases.com/cases/steam-locomotive-transformation-film/cover-3b0d71395b57.jpg)](https://www.evalcases.com/cases/steam-locomotive-transformation-film)
+[![Steam Locomotive Transformation Film — watch on VibeBench](https://files.evalcases.com/cases/steam-locomotive-transformation-film/x-image-d01437dd2081.jpg)](https://www.evalcases.com/cases/steam-locomotive-transformation-film)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/steam-locomotive-transformation-film)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/steam-locomotive-transformation-film)
 
 **Note:** Via @0kncn on X.
 

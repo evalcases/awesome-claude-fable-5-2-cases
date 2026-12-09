@@ -13,9 +13,9 @@ A 3D European village whose residents the player can walk up to and talk with.
 
 ## Output
 
-[![3D European Village with Talkable Residents](https://files.evalcases.com/cases/talkable-3d-european-village/cover-d6ddec8c0614.jpg)](https://www.evalcases.com/cases/talkable-3d-european-village)
+[![3D European Village with Talkable Residents — watch on VibeBench](https://files.evalcases.com/cases/talkable-3d-european-village/x-image-456af45110b2.jpg)](https://www.evalcases.com/cases/talkable-3d-european-village)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/talkable-3d-european-village)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/talkable-3d-european-village)
 
 **Note:** Via @MatthewBerman on X.
 

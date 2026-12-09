@@ -19,9 +19,9 @@ A fully coded animation of a saber-toothed tiger hunting bison, with synthesized
 
 ## Output
 
-[![Saber-Toothed Tiger Hunting Bison](https://files.evalcases.com/cases/sabertooth-hunting-bison-animation/cover-d73dc4b0f219.jpg)](https://www.evalcases.com/cases/sabertooth-hunting-bison-animation)
+[![Saber-Toothed Tiger Hunting Bison — watch on VibeBench](https://files.evalcases.com/cases/sabertooth-hunting-bison-animation/x-image-f766fe4993f0.jpg)](https://www.evalcases.com/cases/sabertooth-hunting-bison-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/sabertooth-hunting-bison-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/sabertooth-hunting-bison-animation)
 
 **Note:** Via @wshuyi on X.
 

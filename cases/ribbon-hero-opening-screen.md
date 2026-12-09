@@ -13,9 +13,9 @@ An animated opening screen for Ribbon Hero.
 
 ## Output
 
-[![Ribbon Hero Opening Screen](../assets/ribbon-hero-opening-screen.jpg)](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
+[![Ribbon Hero Opening Screen — watch on VibeBench](../assets/ribbon-hero-opening-screen.jpg)](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ribbon-hero-opening-screen)
 
 **Note:** Via @viktoroddy on X.
 

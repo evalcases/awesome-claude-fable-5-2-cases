@@ -14,9 +14,13 @@ Paintings in a fictional artist's style, produced by simulating brushstrokes in 
 
 ## Output
 
-[![Python-Simulated Brushstroke Paintings](https://files.evalcases.com/cases/python-simulated-brushstroke-painting/cover-f78bbe94daf0.jpg)](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
+[![Python-Simulated Brushstroke Paintings](https://files.evalcases.com/cases/python-simulated-brushstroke-painting/x-image-af008bcce8f9.jpg)](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
+[![Python-Simulated Brushstroke Paintings](https://files.evalcases.com/cases/python-simulated-brushstroke-painting/x-image-952fe4e654f5.jpg)](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
+
+[![Python-Simulated Brushstroke Paintings](https://files.evalcases.com/cases/python-simulated-brushstroke-painting/x-image-f0c1731365f7.jpg)](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
+
+[![Python-Simulated Brushstroke Paintings](https://files.evalcases.com/cases/python-simulated-brushstroke-painting/x-image-937df760e98e.jpg)](https://www.evalcases.com/cases/python-simulated-brushstroke-painting)
 
 **Note:** Via @jkeatn on X.
 

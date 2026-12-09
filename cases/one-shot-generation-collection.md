@@ -14,9 +14,9 @@ A collection of one-shot generations from Fable 5.2.
 
 ## Output
 
-[![One-Shot Generation Collection](https://files.evalcases.com/cases/one-shot-generation-collection/cover-f807dc499d72.jpg)](https://www.evalcases.com/cases/one-shot-generation-collection)
+[![One-Shot Generation Collection — watch on VibeBench](https://files.evalcases.com/cases/one-shot-generation-collection/x-image-602387b9b277.jpg)](https://www.evalcases.com/cases/one-shot-generation-collection)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-shot-generation-collection)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-shot-generation-collection)
 
 **Note:** Via @WesRoth on X.
 

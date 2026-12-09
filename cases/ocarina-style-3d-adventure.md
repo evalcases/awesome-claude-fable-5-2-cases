@@ -13,9 +13,9 @@ A 3D action-adventure prototype modeled on the feel of Ocarina of Time.
 
 ## Output
 
-[![Ocarina of Time-Style 3D Adventure](https://files.evalcases.com/cases/ocarina-style-3d-adventure/cover-ecb55a00e1c2.jpg)](https://www.evalcases.com/cases/ocarina-style-3d-adventure)
+[![Ocarina of Time-Style 3D Adventure — watch on VibeBench](https://files.evalcases.com/cases/ocarina-style-3d-adventure/x-image-825f499f9307.jpg)](https://www.evalcases.com/cases/ocarina-style-3d-adventure)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/ocarina-style-3d-adventure)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ocarina-style-3d-adventure)
 
 **Note:** Via @The_Alex on X.
 

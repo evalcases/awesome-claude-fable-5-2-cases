@@ -13,9 +13,9 @@ Portals, a flight through portals into 471 separately coded worlds.
 
 ## Output
 
-[![Portals: Flying Through 471 Coded Worlds](https://files.evalcases.com/cases/portals-471-coded-worlds/cover-bef7af181762.jpg)](https://www.evalcases.com/cases/portals-471-coded-worlds)
+[![Portals: Flying Through 471 Coded Worlds — watch on VibeBench](https://files.evalcases.com/cases/portals-471-coded-worlds/x-image-4091c36c4910.jpg)](https://www.evalcases.com/cases/portals-471-coded-worlds)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/portals-471-coded-worlds)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/portals-471-coded-worlds)
 
 **Note:** Via @emollick on X.
 

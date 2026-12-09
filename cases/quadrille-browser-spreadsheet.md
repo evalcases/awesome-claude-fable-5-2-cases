@@ -13,9 +13,9 @@ Quadrille, an Excel-style spreadsheet app running in the browser.
 
 ## Output
 
-[![Quadrille: Excel-Style Spreadsheet in the Browser](https://files.evalcases.com/cases/quadrille-browser-spreadsheet/cover-14311bc4b2c1.jpg)](https://www.evalcases.com/cases/quadrille-browser-spreadsheet)
+[![Quadrille: Excel-Style Spreadsheet in the Browser — watch on VibeBench](https://files.evalcases.com/cases/quadrille-browser-spreadsheet/x-image-3cf804d4c19e.jpg)](https://www.evalcases.com/cases/quadrille-browser-spreadsheet)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/quadrille-browser-spreadsheet)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/quadrille-browser-spreadsheet)
 
 **Note:** Via @MatthewBerman on X.
 

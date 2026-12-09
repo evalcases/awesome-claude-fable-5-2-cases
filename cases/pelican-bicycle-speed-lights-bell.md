@@ -13,9 +13,9 @@ The bicycling pelican test extended with speed control, working lights and a bel
 
 ## Output
 
-[![Bicycling Pelican with Speed, Lights and Bell](https://files.evalcases.com/cases/pelican-bicycle-speed-lights-bell/cover-ad83c7e19530.jpg)](https://www.evalcases.com/cases/pelican-bicycle-speed-lights-bell)
+[![Bicycling Pelican with Speed, Lights and Bell — watch on VibeBench](https://files.evalcases.com/cases/pelican-bicycle-speed-lights-bell/x-image-352d69fb59c2.jpg)](https://www.evalcases.com/cases/pelican-bicycle-speed-lights-bell)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-speed-lights-bell)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-speed-lights-bell)
 
 **Note:** Via @NFT_Chen on X.
 

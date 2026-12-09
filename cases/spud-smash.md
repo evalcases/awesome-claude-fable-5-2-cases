@@ -13,9 +13,9 @@ SPUD SMASH, a physics toy where a potato smashes blue chairs around a room.
 
 ## Output
 
-[![SPUD SMASH](https://files.evalcases.com/cases/spud-smash/cover-35e663f905f5.jpg)](https://www.evalcases.com/cases/spud-smash)
+[![SPUD SMASH — watch on VibeBench](https://files.evalcases.com/cases/spud-smash/x-image-eed82c21781c.jpg)](https://www.evalcases.com/cases/spud-smash)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/spud-smash)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/spud-smash)
 
 **Note:** Via @argofowl on X.
 

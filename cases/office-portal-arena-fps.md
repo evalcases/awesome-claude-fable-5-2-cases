@@ -13,9 +13,9 @@ An arena first-person shooter with portals, set in an office.
 
 ## Output
 
-[![Arena FPS with Portals in an Office](https://files.evalcases.com/cases/office-portal-arena-fps/cover-54f86eae393e.jpg)](https://www.evalcases.com/cases/office-portal-arena-fps)
+[![Arena FPS with Portals in an Office — watch on VibeBench](https://files.evalcases.com/cases/office-portal-arena-fps/x-image-bfb09582f7b7.jpg)](https://www.evalcases.com/cases/office-portal-arena-fps)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/office-portal-arena-fps)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/office-portal-arena-fps)
 
 **Note:** Via @_sholtodouglas on X.
 

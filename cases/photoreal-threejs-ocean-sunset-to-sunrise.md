@@ -20,9 +20,9 @@ Build a mesmerizing beautiful and stunning state of the art never seen before th
 
 ## Output
 
-[![Photo-Real Three.js Ocean, Sunset to Sunrise](https://files.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise/cover-6e1fab8480e2.jpg)](https://www.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise)
+[![Photo-Real Three.js Ocean, Sunset to Sunrise — watch on VibeBench](https://files.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise/x-image-8eeb94d7f413.jpg)](https://www.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/photoreal-threejs-ocean-sunset-to-sunrise)
 
 **Note:** Via @kloss_xyz on X.
 

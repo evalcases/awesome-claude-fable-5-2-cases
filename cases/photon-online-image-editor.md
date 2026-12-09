@@ -13,9 +13,9 @@ Photon, a Photoshop-style online image editor with layers and tools.
 
 ## Output
 
-[![Photon: Photoshop-Style Image Editor](https://files.evalcases.com/cases/photon-online-image-editor/cover-8e3b27d61c8d.jpg)](https://www.evalcases.com/cases/photon-online-image-editor)
+[![Photon: Photoshop-Style Image Editor — watch on VibeBench](https://files.evalcases.com/cases/photon-online-image-editor/x-image-adbe1a8aa806.jpg)](https://www.evalcases.com/cases/photon-online-image-editor)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/photon-online-image-editor)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/photon-online-image-editor)
 
 **Note:** Via @MatthewBerman on X.
 

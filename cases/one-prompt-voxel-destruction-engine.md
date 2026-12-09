@@ -14,9 +14,9 @@ A voxel destruction engine in the browser, started from a single prompt.
 
 ## Output
 
-[![One-Prompt Voxel Destruction Engine](https://files.evalcases.com/cases/one-prompt-voxel-destruction-engine/cover-8e342fbcc619.jpg)](https://www.evalcases.com/cases/one-prompt-voxel-destruction-engine)
+[![One-Prompt Voxel Destruction Engine — watch on VibeBench](https://files.evalcases.com/cases/one-prompt-voxel-destruction-engine/x-image-238153cb08e5.jpg)](https://www.evalcases.com/cases/one-prompt-voxel-destruction-engine)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-prompt-voxel-destruction-engine)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-prompt-voxel-destruction-engine)
 
 **Note:** Via @mattshumer_ on X.
 
