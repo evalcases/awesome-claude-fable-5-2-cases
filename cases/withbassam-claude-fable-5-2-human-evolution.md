@@ -9,7 +9,7 @@ The author used Claude Fable 5.2 to make a short about human evolution from clay
 | Model | [Claude Fable 5.2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@withbassam](https://x.com/withbassam) |
-| Original post | 16k views · 305 likes · 3 reposts · 213 bookmarks · 22 replies (as of 2026-12-08) |
+| Original post | 16k views · 305 likes · 3 reposts · 213 bookmarks · 22 replies (as of 2026-12-09) |
 
 ## Output
 
