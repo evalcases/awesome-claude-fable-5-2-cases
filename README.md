@@ -5,7 +5,7 @@
 The best real-world Claude Fable 5.2 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Anthropic  
-**Released:** 2026-11-09  
+**Released:** 2026-11-08  
 **On EvalCases:** https://www.evalcases.com/models/claude-fable-5-2
 
 ## Cases (83)
