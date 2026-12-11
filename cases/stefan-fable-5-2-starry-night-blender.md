@@ -10,7 +10,7 @@ Fable 5.2 wrote a Python paint simulator in Blender that follows a scan of Starr
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) |
-| Original post | 3.8k views · 77 likes · 4 reposts · 25 bookmarks · 5 replies (as of 2026-12-08) |
+| Original post | 3.9k views · 77 likes · 4 reposts · 25 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Output
 
