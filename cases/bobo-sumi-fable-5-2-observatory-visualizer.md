@@ -9,7 +9,7 @@ bobo_sumi had Claude Fable 5.2 write a real-time renderer for the album Observat
 | Model | [Claude Fable 5.2](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@bobo_sumi](https://x.com/bobo_sumi) |
-| Original post | 5.1k views · 7 likes · 1 reposts · 7 bookmarks · 2 replies (as of 2026-12-12) |
+| Original post | 6.2k views · 9 likes · 1 reposts · 8 bookmarks · 3 replies (as of 2026-12-13) |
 
 ## Output
 
