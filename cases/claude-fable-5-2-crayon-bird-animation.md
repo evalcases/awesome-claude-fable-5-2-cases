@@ -9,7 +9,7 @@
 | Model | [Claude Fable 5.2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kevin_t_ngo](https://x.com/kevin_t_ngo) |
-| Original post | 31k views · 556 likes · 30 reposts · 356 bookmarks · 50 replies (as of 2026-12-15) |
+| Original post | 32k views · 556 likes · 30 reposts · 356 bookmarks · 50 replies (as of 2026-12-16) |
 
 ## Output
 
