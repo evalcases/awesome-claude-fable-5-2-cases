@@ -139,7 +139,7 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [EvalCases
 </tr>
 </table>
 
-## Comparisons (53)
+## Comparisons (54)
 
 Claude Fable 5.2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -212,17 +212,18 @@ Claude Fable 5.2 side by side with other models. Each comparison also appears in
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-single-cylinder-engine"><img src="assets/thumbs/astra-single-cylinder-engine.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/astra-single-cylinder-engine.md">Single-Cylinder Engine Cross-Section</a> · 👍 74</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fable-vs-astra-game-builds-comparison"><img src="assets/thumbs/fable-vs-astra-game-builds-comparison.jpg" width="200" alt="Game Builds with the Same Prompts: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/fable-vs-astra-game-builds-comparison.md">Game Builds with the Same Prompts: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 55</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neural-walker-evolution-comparison"><img src="assets/thumbs/neural-walker-evolution-comparison.jpg" width="200" alt="Neural Network Walkers Learning to Walk"></a><br><a href="comparisons/neural-walker-evolution-comparison.md">Neural Network Walkers Learning to Walk</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/times-square-after-rain-threejs-comparison"><img src="assets/thumbs/times-square-after-rain-threejs-comparison.jpg" width="200" alt="Times Square After the Rain in Three.js: GPT-6.3 Astra vs Fable 5.2 vs Opus 5.5"></a><br><a href="comparisons/times-square-after-rain-threejs-comparison.md">Times Square After the Rain in Three.js: GPT-6.3 Astra vs Fable 5.2 vs Opus 5.5</a> · 👍 36</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/times-square-after-rain-threejs-comparison"><img src="assets/thumbs/times-square-after-rain-threejs-comparison.jpg" width="200" alt="Times Square After the Rain in Three.js: GPT-6.3 Astra vs Fable 5.2 vs Opus 5.5"></a><br><a href="comparisons/times-square-after-rain-threejs-comparison.md">Times Square After the Rain in Three.js: GPT-6.3 Astra vs Fable 5.2 vs Opus 5.5</a> · 👍 36</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-blender-motion-vs-fable"><img src="assets/thumbs/astra-blender-motion-vs-fable.jpg" width="200" alt="Blender Motion Test vs Fable 5.2"></a><br><a href="comparisons/astra-blender-motion-vs-fable.md">Blender Motion Test vs Fable 5.2</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rubiks-cube-shatter"><img src="assets/thumbs/astra-rubiks-cube-shatter.jpg" width="200" alt="Rubik's Cube Shatter"></a><br><a href="comparisons/astra-rubiks-cube-shatter.md">Rubik's Cube Shatter</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rabbit-photo-to-3d-model-astra-vs-fable-comparison"><img src="assets/thumbs/rabbit-photo-to-3d-model-astra-vs-fable-comparison.jpg" width="200" alt="Rabbit photo turned into a 3D model: GPT-6.3 Astra vs Claude Fable 5.2"></a><br><a href="comparisons/rabbit-photo-to-3d-model-astra-vs-fable-comparison.md">Rabbit photo turned into a 3D model: GPT-6.3 Astra vs Claude Fable 5.2</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 </tr>
 </table>
