@@ -11,6 +11,12 @@ A metallic logo turned into a 3D motion graphics sequence.
 | Author | [@hello_amani](https://x.com/hello_amani) |
 | Original post | 51k views · 653 likes · 19 reposts · 13 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+make my logo reveal in 3D with chromatic metal and grids
+```
+
 ## Output
 
 [![Metallic Logo 3D Motion Graphics — watch on EvalCases](https://files.evalcases.com/cases/metallic-logo-3d-motion/x-image-30e7d50558e3.jpg)](https://www.evalcases.com/cases/metallic-logo-3d-motion)

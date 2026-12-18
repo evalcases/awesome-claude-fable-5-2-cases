@@ -12,6 +12,12 @@ A first-century Jerusalem neighborhood reconstructed in Blender.
 | Author | [@kplikethebird](https://x.com/kplikethebird) |
 | Original post | 11k views · 42 likes · 4 reposts · 5 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+Build an immersive, historically accurate 3D model of Jerusalem during the week of Jesus's final visit using Blender.
+```
+
 ## Output
 
 [![First-Century Jerusalem in Blender — watch on EvalCases](https://files.evalcases.com/cases/first-century-jerusalem-in-blender/x-image-feda63f207ef.jpg)](https://www.evalcases.com/cases/first-century-jerusalem-in-blender)
