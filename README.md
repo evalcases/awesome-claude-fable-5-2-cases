@@ -139,7 +139,7 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [EvalCases
 </tr>
 </table>
 
-## Comparisons (57)
+## Comparisons (58)
 
 Claude Fable 5.2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -225,11 +225,12 @@ Claude Fable 5.2 side by side with other models. Each comparison also appears in
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rabbit-photo-to-3d-model-astra-vs-fable-comparison"><img src="assets/thumbs/rabbit-photo-to-3d-model-astra-vs-fable-comparison.jpg" width="200" alt="Rabbit photo turned into a 3D model: GPT-6.3 Astra vs Claude Fable 5.2"></a><br><a href="comparisons/rabbit-photo-to-3d-model-astra-vs-fable-comparison.md">Rabbit photo turned into a 3D model: GPT-6.3 Astra vs Claude Fable 5.2</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/quoridor-fable-vs-astra"><img src="assets/thumbs/quoridor-fable-vs-astra.jpg" width="200" alt="Quoridor Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/quoridor-fable-vs-astra.md">Quoridor Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 34</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chess-match-fable-vs-astra"><img src="assets/thumbs/chess-match-fable-vs-astra.jpg" width="200" alt="Chess Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/chess-match-fable-vs-astra.md">Chess Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 16</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chess-match-fable-vs-astra"><img src="assets/thumbs/chess-match-fable-vs-astra.jpg" width="200" alt="Chess Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/chess-match-fable-vs-astra.md">Chess Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 21</td>
 </tr>
 </table>
 
