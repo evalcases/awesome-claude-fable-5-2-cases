@@ -9,7 +9,7 @@ A simulated chess match between Claude Fable 5.2 (white) and GPT-6.3 Astra (blac
 | Models | [Claude Fable 5.2](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kari_ok6](https://x.com/kari_ok6) |
-| Original post | 11k views · 21 likes · 3 reposts · 2 bookmarks · 0 replies (as of 2026-12-18) |
+| Original post | 12k views · 21 likes · 3 reposts · 2 bookmarks · 0 replies (as of 2026-12-19) |
 
 ## Side-by-side output
 
