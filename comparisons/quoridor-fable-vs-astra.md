@@ -9,7 +9,7 @@ A game of Quoridor between Fable 5.2 and Astra 6.3, both on max reasoning with n
 | Models | [Claude Fable 5.2](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@PlayAstrocade](https://x.com/PlayAstrocade) |
-| Original post | 5.9k views · 39 likes · 3 reposts · 11 bookmarks · 3 replies (as of 2026-12-20) |
+| Original post | 6k views · 40 likes · 3 reposts · 11 bookmarks · 3 replies (as of 2026-12-20) |
 
 ## Side-by-side output
 
