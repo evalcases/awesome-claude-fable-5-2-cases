@@ -139,7 +139,7 @@ The best real-world Claude Fable 5.2 outputs people posted, picked by [EvalCases
 </tr>
 </table>
 
-## Comparisons (58)
+## Comparisons (59)
 
 Claude Fable 5.2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -211,24 +211,25 @@ Claude Fable 5.2 side by side with other models. Each comparison also appears in
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/emberwatch-tower-defense-side-by-side"><img src="assets/thumbs/emberwatch-tower-defense-side-by-side.jpg" width="200" alt="Emberwatch tower defense, Astra vs Fable side by side"></a><br><a href="comparisons/emberwatch-tower-defense-side-by-side.md">Emberwatch tower defense, Astra vs Fable side by side</a> · 👍 65</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave"><img src="assets/thumbs/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation"></a><br><a href="comparisons/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.md">Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fable-vs-astra-game-builds-comparison"><img src="assets/thumbs/fable-vs-astra-game-builds-comparison.jpg" width="200" alt="Game Builds with the Same Prompts: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/fable-vs-astra-game-builds-comparison.md">Game Builds with the Same Prompts: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 67</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-gta-game-attempt"><img src="assets/thumbs/astra-gta-game-attempt.jpg" width="200" alt="GTA Game Attempt"></a><br><a href="comparisons/astra-gta-game-attempt.md">GTA Game Attempt</a> · 👍 81</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desert-horse-gallop-comparison"><img src="assets/thumbs/desert-horse-gallop-comparison.jpg" width="200" alt="Desert Horse Gallop Comparison"></a><br><a href="comparisons/desert-horse-gallop-comparison.md">Desert Horse Gallop Comparison</a> · 👍 77</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-single-cylinder-engine"><img src="assets/thumbs/astra-single-cylinder-engine.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/astra-single-cylinder-engine.md">Single-Cylinder Engine Cross-Section</a> · 👍 74</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-single-cylinder-engine"><img src="assets/thumbs/astra-single-cylinder-engine.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/astra-single-cylinder-engine.md">Single-Cylinder Engine Cross-Section</a> · 👍 74</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neural-walker-evolution-comparison"><img src="assets/thumbs/neural-walker-evolution-comparison.jpg" width="200" alt="Neural Network Walkers Learning to Walk"></a><br><a href="comparisons/neural-walker-evolution-comparison.md">Neural Network Walkers Learning to Walk</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/quoridor-fable-vs-astra"><img src="assets/thumbs/quoridor-fable-vs-astra.jpg" width="200" alt="Quoridor Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/quoridor-fable-vs-astra.md">Quoridor Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 41</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-blender-motion-vs-fable"><img src="assets/thumbs/astra-blender-motion-vs-fable.jpg" width="200" alt="Blender Motion Test vs Fable 5.2"></a><br><a href="comparisons/astra-blender-motion-vs-fable.md">Blender Motion Test vs Fable 5.2</a> · 👍 58</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-blender-motion-vs-fable"><img src="assets/thumbs/astra-blender-motion-vs-fable.jpg" width="200" alt="Blender Motion Test vs Fable 5.2"></a><br><a href="comparisons/astra-blender-motion-vs-fable.md">Blender Motion Test vs Fable 5.2</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-rubiks-cube-shatter"><img src="assets/thumbs/astra-rubiks-cube-shatter.jpg" width="200" alt="Rubik's Cube Shatter"></a><br><a href="comparisons/astra-rubiks-cube-shatter.md">Rubik's Cube Shatter</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rabbit-photo-to-3d-model-astra-vs-fable-comparison"><img src="assets/thumbs/rabbit-photo-to-3d-model-astra-vs-fable-comparison.jpg" width="200" alt="Rabbit photo turned into a 3D model: GPT-6.3 Astra vs Claude Fable 5.2"></a><br><a href="comparisons/rabbit-photo-to-3d-model-astra-vs-fable-comparison.md">Rabbit photo turned into a 3D model: GPT-6.3 Astra vs Claude Fable 5.2</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-baked-binaries-round-2"><img src="assets/thumbs/astra-baked-binaries-round-2.jpg" width="200" alt="Three.js Benchmark Round 2"></a><br><a href="comparisons/astra-baked-binaries-round-2.md">Three.js Benchmark Round 2</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chess-match-fable-vs-astra"><img src="assets/thumbs/chess-match-fable-vs-astra.jpg" width="200" alt="Chess Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra"></a><br><a href="comparisons/chess-match-fable-vs-astra.md">Chess Match at Maximum Reasoning: Claude Fable 5.2 vs GPT-6.3 Astra</a> · 👍 22</td>
 </tr>
