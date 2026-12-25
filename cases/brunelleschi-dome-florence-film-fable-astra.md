@@ -9,7 +9,7 @@ A 90-second film of Brunelleschi's dome being built over Florence from 1418 to 1
 | Model | [Claude Fable 5.2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AravSrinivas](https://x.com/AravSrinivas) |
-| Original post | 21k views · 208 likes · 15 reposts · 53 bookmarks · 52 replies (as of 2026-12-24) |
+| Original post | 37k views · 373 likes · 32 reposts · 94 bookmarks · 69 replies (as of 2026-12-25) |
 
 ## Output
 
