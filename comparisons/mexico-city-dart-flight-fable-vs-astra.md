@@ -9,7 +9,7 @@ A stacked comparison of one dart flight through Mexico City, with Claude Fable 5
 | Models | [Claude Fable 5.2](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@kulichRS](https://x.com/kulichRS) |
-| Original post | 13k views · 31 likes · 2 reposts · 17 bookmarks · 1 replies (as of 2026-12-28) |
+| Original post | 13k views · 32 likes · 2 reposts · 17 bookmarks · 1 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 
